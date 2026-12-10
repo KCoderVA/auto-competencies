@@ -1,0 +1,30 @@
+# Normalize line endings in the repository (LF); Git converts on checkout as configured.
+* text=auto eol=lf
+
+# Windows command scripts require CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# PowerShell works with LF on Windows PowerShell 5.1 and PowerShell 7 (cross-platform CI)
+*.ps1 text eol=lf
+*.psm1 text eol=lf
+*.psd1 text eol=lf
+
+# Binary formats - never diff or normalize
+*.xlsx binary
+*.xls binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.msapp binary
+*.msapr binary
+
+# GitHub Linguist hints
+docs/** linguist-documentation
+*.pa.yaml linguist-language=YAML
+*.fx.yaml linguist-language=YAML

@@ -1,0 +1,29 @@
+{
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false
+  },
+  "editor.rulers": [100],
+  "search.exclude": {
+    "archive/**": true,
+    "docs/source/exampleTemplates/**": true,
+    "src/powerApps/.unpacked/**/pkgs/**": true,
+    "src/powerApps/.unpacked/**/EditorState/**": true,
+    "src/powerApps/.zip/**": true,
+    "**/node_modules/**": true,
+    "**/.venv/**": true
+  },
+  "files.watcherExclude": {
+    "archive/**": true,
+    "**/node_modules/**": true,
+    "**/.venv/**": true
+  },
+  "chat.useAgentsMdFile": true,
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "powershell.codeFormatting.preset": "OTBS",
+  "powershell.scriptAnalysis.settingsPath": "scripts/powershell/PSScriptAnalyzerSettings.psd1",
+  "python.analysis.extraPaths": ["scripts/python"]
+}

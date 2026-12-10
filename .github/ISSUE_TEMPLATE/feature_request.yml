@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest an enhancement to the form, app, lists, flows, automation or documentation.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - HTML self-attestation form
+        - Canvas app
+        - SharePoint lists / import workbooks
+        - Power Automate flows
+        - Repository scripts / CI
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: Who needs this, and what is hard today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on contracts
+      description: Does this change the URL parameter contract, a SharePoint schema or catalog keys? (These require a version bump; MAJOR after 1.0.)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked the plan of action and existing issues.
+          required: true
+        - label: This request contains no PHI or staff personal data.
+          required: true

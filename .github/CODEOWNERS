@@ -1,0 +1,7 @@
+# Code owners: every change is reviewed by the project owner.
+# Docs: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+*                       @KCoderVA
+/.github/               @KCoderVA
+/scripts/               @KCoderVA
+/src/powerApps/         @KCoderVA
+/src/sharePoint/        @KCoderVA

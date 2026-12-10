@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a defect in the HTML form, canvas app, SharePoint lists, flows, scripts or docs.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy first:** do not include patient information (PHI), staff personal data or internal links that carry personal or tracking parameters.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - HTML self-attestation form
+        - Canvas app
+        - SharePoint lists / import workbooks
+        - Power Automate flows
+        - Repository scripts / CI
+        - Documentation
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Project version
+      description: From VERSION, the HTML form footer, or the canvas app version label.
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. See error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual result
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser and version, device, Power Apps web or mobile player.
+      placeholder: "Microsoft Edge 1xx, Windows 11"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: This report contains no PHI, no staff personal data and no internal links with personal or tracking parameters.
+          required: true

@@ -1,0 +1,15 @@
+# Keeps GitHub Actions and Python script dependencies current.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci
+  - package-ecosystem: pip
+    directory: /scripts/python
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: build

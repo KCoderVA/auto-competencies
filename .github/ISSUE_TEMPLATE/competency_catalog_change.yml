@@ -1,0 +1,57 @@
+name: Competency catalog change
+description: Request a new, changed or retired competency skill, topic, sub-topic, role scope or supporting link.
+title: "[Catalog]: "
+labels: ["catalog", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Catalog changes create a new **CatalogVersion**. Existing `SkillKey` and `ResponseIndex` values are never reused or renumbered; retired skills are set to inactive. Content changes need approval from the HAS training owner.
+  - type: dropdown
+    id: change-type
+    attributes:
+      label: Type of change
+      options:
+        - Add a new skill
+        - Change skill wording
+        - Retire a skill
+        - Change role scope (Scheduler / Enrollment / AOD / Supervisor)
+        - Change verification method
+        - Add or fix a supporting link
+        - Topic or sub-topic change
+    validations:
+      required: true
+  - type: input
+    id: skill-key
+    attributes:
+      label: Affected SkillKey(s)
+      description: For example CPRS-CONS-003. Leave blank for new skills.
+  - type: input
+    id: location
+    attributes:
+      label: System and topic
+      placeholder: "CPRS > CPRS: Consults"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text or value
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed text or value
+    validations:
+      required: true
+  - type: input
+    id: approver
+    attributes:
+      label: Approving HAS training owner (role, not personal contact details)
+      placeholder: "HAS Training Coordinator"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: Links are sanitized (no personal or tracking parameters) and no PHI or staff personal data is included.
+          required: true

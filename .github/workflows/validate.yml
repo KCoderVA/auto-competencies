@@ -1,0 +1,41 @@
+# Repository hygiene and static checks for every push to main and every pull request.
+# Last updated in project version 0.1.1 (2026-12-10)
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  hygiene:
+    name: Repository hygiene
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Repository hygiene checks (VERSION, CHANGELOG, root, names, links, sensitive data)
+        shell: pwsh
+        run: ./scripts/powershell/Test-RepoHygiene.ps1
+
+      - name: PowerShell script analysis (errors fail the build)
+        shell: pwsh
+        run: |
+          if (-not (Get-Module -ListAvailable -Name PSScriptAnalyzer)) {
+            Install-Module -Name PSScriptAnalyzer -Scope CurrentUser -Force -ErrorAction Stop
+          }
+          $results = @(Invoke-ScriptAnalyzer -Path ./scripts/powershell -Recurse -Settings ./scripts/powershell/PSScriptAnalyzerSettings.psd1 -Severity Error)
+          $results | Format-Table -AutoSize | Out-String -Width 200 | Write-Host
+          if ($results.Count -gt 0) { exit 1 }
+
+      - name: Python syntax check
+        run: python3 -m compileall -q scripts/python

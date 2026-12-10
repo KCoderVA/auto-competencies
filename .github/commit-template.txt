@@ -1,0 +1,18 @@
+# <type>(<scope>): <imperative summary, max ~72 chars> [vX.Y.Z]
+#
+# types : feat fix docs data build ci chore refactor test perf revert
+# scopes: plan governance html catalog sharepoint powerapps flows scripts ci docs release
+# Breaking change: add "!" after the scope and a "BREAKING CHANGE:" footer.
+#
+# Body (wrap at ~100 chars):
+#   - What changed and why
+#   - Files/areas touched; archive copies made (archive/ mirror)
+#   - Validation performed (Test-RepoHygiene.ps1, tests)
+#   - Follow-ups / open questions
+#
+# Footers:
+#   Refs: #123
+#   Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>   (keep for AI-assisted commits)
+#
+# Lines starting with "#" are ignored by Git.
+# Enable locally (repository only):  git config commit.template .github/commit-template.txt

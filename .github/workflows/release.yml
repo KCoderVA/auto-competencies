@@ -1,0 +1,53 @@
+# Publishes a GitHub Release when a vX.Y.Z tag is pushed.
+# Release notes come from the matching CHANGELOG.md section; matching dist/vX.Y.Z_* files are attached.
+# Last updated in project version 0.1.1 (2026-12-10)
+name: Release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Publish GitHub release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Verify the tag matches VERSION
+        shell: pwsh
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          $version = (Get-Content -Raw -Path VERSION).Trim()
+          if ($env:TAG -ne "v$version") { throw "Tag $env:TAG does not match VERSION $version." }
+
+      - name: Repository hygiene checks
+        shell: pwsh
+        run: ./scripts/powershell/Test-RepoHygiene.ps1
+
+      - name: Build release notes from CHANGELOG.md
+        shell: pwsh
+        env:
+          TAG: ${{ github.ref_name }}
+        run: ./scripts/powershell/Get-ReleaseNotes.ps1 -Version $env:TAG -OutFile release-notes.md
+
+      - name: Create the GitHub release (pre-release for 0.y.z)
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          $version = $env:TAG.TrimStart('v')
+          $ghArgs = @('release', 'create', $env:TAG, '--title', "v$version", '--notes-file', 'release-notes.md', '--verify-tag')
+          if ($version -match '^0\.') { $ghArgs += '--prerelease' }
+          if (Test-Path -Path dist) {
+            $assets = @(Get-ChildItem -Path dist -Recurse -File -Filter "v${version}_*" | ForEach-Object { $_.FullName })
+            if ($assets.Count -gt 0) { $ghArgs += $assets }
+          }
+          & gh @ghArgs
+          if ($LASTEXITCODE -ne 0) { throw "gh release create failed with exit code $LASTEXITCODE." }

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="description" content="509 HAS Auto-Competencies: digital competency self-attestation and sign-off for Health Administration Service, Charlie Norwood VA Medical Center.">
+<title>509 HAS Auto-Competencies</title>
+<!-- Public project page (GitHub Pages serves docs/). Keep #projectVersion equal to VERSION.
+     Last updated in project version 0.1.1 (2026-12-10) -->
+<style>
+  :root {
+    --navy: #112e51; --navy2: #1b4478; --blue: #205493; --gold: #fdb81e; --goldsoft: #fff4d6;
+    --ink: #1b1b1b; --muted: #4a5059; --line: #dfe3ea; --bg: #f3f5f9; --card: #ffffff;
+    --green: #1f6b3d; --greensoft: #e3f2e8; --grey: #5b616b; --greysoft: #eef0f3;
+    --shadow: 0 1px 2px rgba(17,46,81,.08), 0 4px 14px rgba(17,46,81,.07); --r: 14px;
+  }
+  [data-theme="dark"] {
+    --ink: #e8ecf2; --muted: #b6bec9; --line: #2f3b4c; --bg: #0f1722; --card: #172233;
+    --greensoft: #17382a; --greysoft: #233041; --goldsoft: #3a3018; --shadow: 0 1px 2px rgba(0,0,0,.4);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { margin: 0; font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  a { color: var(--blue); }
+  [data-theme="dark"] a { color: #8fc1ff; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--gold); color: var(--navy); padding: 8px 14px; border-radius: 8px; font-weight: 700; z-index: 10; }
+  .skip:focus { left: 8px; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 60%, #2b6cb0 100%); color: #fff; padding: 28px 0 56px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .eyebrow { letter-spacing: .14em; text-transform: uppercase; font-size: 12px; color: var(--gold); font-weight: 700; margin: 0; }
+  h1 { margin: 10px 0 6px; font-size: clamp(28px, 4vw, 42px); line-height: 1.15; }
+  .sub { max-width: 760px; opacity: .92; margin: 0 0 18px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .chip { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+  .chip b { color: var(--gold); }
+  .btn { border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; border-radius: 999px; padding: 7px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+  .btn:hover { background: rgba(255,255,255,.15); }
+  main { margin-top: -30px; padding-bottom: 48px; }
+  section.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); padding: 22px 24px; margin: 0 0 20px; }
+  h2 { margin: 0 0 12px; font-size: 22px; color: var(--navy2); }
+  [data-theme="dark"] h2 { color: #cfe0f7; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  .steps li { border: 1px solid var(--line); border-radius: 12px; padding: 14px 14px 14px 52px; position: relative; counter-increment: s; }
+  .steps li::before { content: counter(s); position: absolute; left: 14px; top: 14px; width: 26px; height: 26px; border-radius: 50%; background: var(--gold); color: var(--navy); font-weight: 800; display: grid; place-items: center; }
+  .steps strong { display: block; margin-bottom: 4px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  caption { text-align: left; color: var(--muted); padding-bottom: 8px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+  .pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .pill.done { background: var(--greensoft); color: var(--green); }
+  [data-theme="dark"] .pill.done { color: #8fe0ad; }
+  .pill.planned { background: var(--greysoft); color: var(--grey); }
+  [data-theme="dark"] .pill.planned { color: #c9d1db; }
+  .pill.next { background: var(--goldsoft); color: #7a5300; }
+  [data-theme="dark"] .pill.next { color: #ffd77a; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  ul.clean { margin: 0; padding-left: 20px; }
+  ul.clean li { margin: 4px 0; }
+  footer { color: var(--muted); font-size: 14px; padding: 8px 0 32px; }
+  @media print { header.hero { background: none; color: #000; } .btn, .skip { display: none; } section.card { box-shadow: none; break-inside: avoid; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <p class="eyebrow">Health Administration Service &middot; Station 509</p>
+      <button class="btn" id="themeToggle" type="button" aria-pressed="false">Dark theme</button>
+    </div>
+    <h1>509 HAS Auto-Competencies</h1>
+    <p class="sub">Digital competency self-attestation and sign-off for new HAS employees at the Charlie Norwood VA Medical Center, Augusta, GA: a standalone HTML form, a Power Apps canvas app, SharePoint lists and Power Automate routing.</p>
+    <ul class="chips" aria-label="Project facts">
+      <li class="chip">Version <b>v<span id="projectVersion">0.1.2</span></b></li>
+      <li class="chip">Status: <b>published &middot; catalog build next</b></li>
+      <li class="chip">License: <b>Apache-2.0</b></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="card" aria-labelledby="how">
+    <h2 id="how">How it works</h2>
+    <ol class="steps">
+      <li><strong>Self-attest</strong>After classroom training, the employee opens the standalone form, chooses a role and marks each skill <em>Competent</em> or <em>Needs Additional Training</em>.</li>
+      <li><strong>Review in the app</strong><em>REVIEW SUBMISSION</em> opens the canvas app with every answer pre-filled; profile details come from Office 365.</li>
+      <li><strong>Submit</strong><em>SUBMIT FORM</em> saves a permanent record to SharePoint and starts the routing flow.</li>
+      <li><strong>Sign-off and recertify</strong>The trainer and supervisor e-sign in turn; annual recertification dates and reminders are tracked for 10 years.</li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="deliverables">
+    <h2 id="deliverables">Deliverables and roadmap</h2>
+    <table>
+      <caption>Target versions follow Semantic Versioning; 1.0.0 is the production release.</caption>
+      <thead><tr><th scope="col">Phase</th><th scope="col">Deliverable</th><th scope="col">Version</th><th scope="col">Status</th></tr></thead>
+      <tbody>
+        <tr><td>0</td><td>Plan of action and repository scaffold</td><td>0.1.1</td><td><span class="pill done">Done</span></td></tr>
+        <tr><td>1</td><td>Owner decisions and GitHub publication</td><td>0.1.2</td><td><span class="pill done">Done</span></td></tr>
+        <tr><td>2</td><td>Competency Catalog: cleanup and SharePoint import workbook</td><td>0.2.0</td><td><span class="pill next">Next</span></td></tr>
+        <tr><td>3</td><td>Competency Submissions: SharePoint import workbook and URL contract</td><td>0.3.0</td><td><span class="pill planned">Planned</span></td></tr>
+        <tr><td>4</td><td>Standalone HTML self-attestation form</td><td>0.4.0</td><td><span class="pill planned">Planned</span></td></tr>
+        <tr><td>5</td><td>Canvas app integration</td><td>0.5.0</td><td><span class="pill planned">Planned</span></td></tr>
+        <tr><td>6</td><td>Power Automate routing and reminder flows</td><td>0.6.0</td><td><span class="pill planned">Planned</span></td></tr>
+        <tr><td>7-8</td><td>End-to-end testing, Section 508 review, pilot, go-live</td><td>0.7.0 - 1.0.0</td><td><span class="pill planned">Planned</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="grid2">
+    <section class="card" aria-labelledby="commitments">
+      <h2 id="commitments">Commitments</h2>
+      <ul class="clean">
+        <li><strong>Privacy:</strong> no patient information anywhere; original source documents and raw app exports stay off the public repository.</li>
+        <li><strong>Accessibility:</strong> Section 508 / WCAG 2.1 AA for the form and the app.</li>
+        <li><strong>Offline-ready:</strong> the HTML form is a single file with no external requests.</li>
+        <li><strong>Traceability:</strong> every change is versioned, archived locally and logged in the changelog.</li>
+      </ul>
+    </section>
+    <section class="card" aria-labelledby="docs">
+      <h2 id="docs">Documentation</h2>
+      <ul class="clean">
+        <li><a href="https://github.com/KCoderVA/auto-competencies/blob/main/docs/v0.1.2_PlanOfAction.md">Plan of Action</a>: architecture, specifications, roadmap, risks</li>
+        <li><a href="https://github.com/KCoderVA/auto-competencies/blob/main/docs/project/v0.1.2_ProjectConventions.md">Project Conventions</a>: versioning, naming, archive, privacy</li>
+        <li><a href="https://github.com/KCoderVA/auto-competencies/blob/main/docs/project/v0.1.2_DecisionLog.md">Decision Log</a> and <a href="https://github.com/KCoderVA/auto-competencies/blob/main/docs/data/v0.1.1_SourceDataAnalysis.md">Source Data Analysis</a></li>
+        <li><a href="https://github.com/KCoderVA/auto-competencies/blob/main/CHANGELOG.md">Changelog</a> and <a href="https://github.com/KCoderVA/auto-competencies/releases">Releases</a></li>
+        <li><a href="https://github.com/KCoderVA/auto-competencies">Source repository on GitHub</a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap">
+  <p>&copy; <span id="year">2026</span> 509 HAS Auto-Competencies contributors &middot; Licensed under the <a href="https://github.com/KCoderVA/auto-competencies/blob/main/LICENSE">Apache License 2.0</a> &middot; Not an official VA website.</p>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  function apply(theme) {
+    root.setAttribute('data-theme', theme);
+    toggle.setAttribute('aria-pressed', String(theme === 'dark'));
+    toggle.textContent = theme === 'dark' ? 'Light theme' : 'Dark theme';
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('autoCompetencies.theme'); } catch (e) { saved = null; }
+  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  apply(saved || (prefersDark ? 'dark' : 'light'));
+  toggle.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('autoCompetencies.theme', next); } catch (e) { /* storage unavailable */ }
+  });
+  document.getElementById('year').textContent = String(new Date().getFullYear());
+  // Refresh the version from the repository's VERSION file when online; keep the static value otherwise.
+  if (window.fetch) {
+    fetch('https://raw.githubusercontent.com/KCoderVA/auto-competencies/main/VERSION', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (t) {
+        var v = (t || '').trim();
+        if (/^\d+\.\d+\.\d+$/.test(v)) { document.getElementById('projectVersion').textContent = v; }
+      })
+      .catch(function () { /* offline or not yet published */ });
+  }
+}());
+</script>
+</body>
+</html>

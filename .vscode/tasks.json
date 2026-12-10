@@ -1,0 +1,72 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Repo: Validate hygiene",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/powershell/Test-RepoHygiene.ps1"],
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Repo: Start change set (bump PATCH)",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/powershell/Update-ProjectVersion.ps1", "-Part", "Patch", "-Title", "${input:changeTitle}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Repo: Start change set (bump MINOR)",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/powershell/Update-ProjectVersion.ps1", "-Part", "Minor", "-Title", "${input:changeTitle}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Repo: Archive current file",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/powershell/Save-ArchiveCopy.ps1", "-Path", "${file}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Repo: Re-version current file (preview)",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/powershell/Rename-VersionedFile.ps1", "-Path", "${file}", "-WhatIf"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Repo: Re-version current file",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/powershell/Rename-VersionedFile.ps1", "-Path", "${file}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Repo: Release notes (current VERSION)",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/powershell/Get-ReleaseNotes.ps1"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Data: Profile source inputs (local-only output)",
+      "type": "process",
+      "command": "py",
+      "args": ["-3", "${workspaceFolder}/scripts/python/analyze_source_inputs.py", "--out", "docs/data/local/source-profile.generated.md"],
+      "linux": { "command": "python3", "args": ["${workspaceFolder}/scripts/python/analyze_source_inputs.py", "--out", "docs/data/local/source-profile.generated.md"] },
+      "osx": { "command": "python3", "args": ["${workspaceFolder}/scripts/python/analyze_source_inputs.py", "--out", "docs/data/local/source-profile.generated.md"] },
+      "options": { "env": { "PYTHONDONTWRITEBYTECODE": "1" } },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "changeTitle",
+      "type": "promptString",
+      "description": "Short change-set title for the CHANGELOG log line"
+    }
+  ]
+}

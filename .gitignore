@@ -1,0 +1,88 @@
+# =============================================================================
+# auto-competencies - .gitignore
+# Private/local-only content MUST stay out of the public repository.
+# Policy: docs/project/v0.1.1_ProjectConventions.md (section 6).
+# Verify before every commit:  git status --ignored   |   git check-ignore -v <path>
+# Last updated in project version 0.1.1 (2026-12-10)
+# =============================================================================
+
+# --- Local-only project areas --------------------------------------------------
+# Archive mirror of superseded file states (local history only)
+/archive/
+# Any folder named "local" at any depth is private scratch space
+**/local/
+
+# --- Original source inputs (only sanitized, generated derivatives are committed)
+/docs/source/userInputs/
+/docs/source/exampleTemplates/
+
+# --- Raw canvas app artifacts (contain staff e-mail addresses, connection IDs,
+#     list GUIDs and internal site URLs - decision D-006)
+/src/powerApps/.msapp/
+/src/powerApps/.unpacked/
+/src/powerApps/.zip/
+*.msapp
+*.msapr
+
+# --- Power Automate / Power Platform exports (sanitize before committing)
+/src/powerAutomate/exports/
+*.solution.zip
+
+# --- Secrets, credentials and certificates -------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+*.secret.*
+secrets.*
+credentials*.json
+
+# --- Python ----------------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# --- Node / browser testing (future Playwright + axe-core tests) ---------------
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+
+# --- Generated release notes (CI and local runs) -------------------------------
+/release-notes*.md
+
+# --- Office, OS and editor temporary files -------------------------------------
+~$*
+*.tmp
+*.bak
+*.swp
+*~
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+*.url
+*.lnk
+*.log
+logs/
+.idea/
+
+# --- VS Code: keep shared settings, ignore personal state ----------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/*.code-workspace
