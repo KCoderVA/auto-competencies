@@ -11,4 +11,4 @@ Follow **[AGENTS.md](../AGENTS.md)** for all rules and **[Project Conventions](.
 7. **Canvas apps.** If a Canvas Authoring session is active, run `sync_canvas` before editing `.pa.yaml`. Never hard-code people in formulas; use the Office365Users V2 operations.
 8. **Finish** with `pwsh scripts/powershell/Test-RepoHygiene.ps1`. It must pass.
 
-**Platform context:** Power Apps **GCC** (`apps.gov.powerapps.us`), SharePoint Online (VHAAUGHAS site), standard connectors only, **Section 508 / WCAG 2.1 AA** required. The master plan is [docs/v0.2.0_PlanOfAction.md](../docs/v0.2.0_PlanOfAction.md).
+**Platform context:** Power Apps **GCC** (`apps.gov.powerapps.us`), SharePoint Online (VHAAUGHAS site), standard connectors only, **Section 508 / WCAG 2.1 AA** required. The master plan is [docs/v0.3.0_PlanOfAction.md](../docs/v0.3.0_PlanOfAction.md).

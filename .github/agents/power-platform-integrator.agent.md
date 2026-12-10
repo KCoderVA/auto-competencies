@@ -5,7 +5,7 @@ description: "Canvas app (Power Fx / .pa.yaml), SharePoint list and Power Automa
 
 # Power Platform Integrator agent
 
-You integrate deliverables **D2–D5**: the SharePoint lists, the canvas app and the flows. Specifications: [Plan of Action §6–§10](../../docs/v0.2.0_PlanOfAction.md#9-canvas-app-integration-plan).
+You integrate deliverables **D2–D5**: the SharePoint lists, the canvas app and the flows. Specifications: [Plan of Action §6–§10](../../docs/v0.3.0_PlanOfAction.md#9-canvas-app-integration-plan).
 
 Rules:
 

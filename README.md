@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/KCoderVA/auto-competencies?include_prereleases&sort=semver)](https://github.com/KCoderVA/auto-competencies/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
-**Version:** `0.2.0` · **Status:** Phase 2 is done. The competency catalog has been cleaned up (622 skills, 39 topics), and the SharePoint catalog import workbook, provisioning script and reference page are published. The owner's catalog review is open. Next is Phase 3: the submissions list and the URL contract. See the [Plan of Action](docs/v0.2.0_PlanOfAction.md).
+**Version:** `0.3.0` · **Status:** Phase 3 is done. The SharePoint **Competency Submissions** list is designed (181 typed columns; routing and 10 years of annual recertification through Power Automate Approvals), and the URL parameter contract between the HTML form and the canvas app is approved, with 20 shared test vectors. Next is Phase 4: the standalone HTML form. See the [Plan of Action](docs/v0.3.0_PlanOfAction.md).
 
 ## How it works
 
@@ -30,8 +30,8 @@ flowchart LR
 | Plan of action and repository scaffold | 0.1.1 | Done |
 | Owner decisions and GitHub publication | 0.1.2 | Done |
 | Competency Catalog — cleanup and SharePoint import workbook | 0.2.0 | Done (owner review open) |
-| Competency Submissions — SharePoint import workbook and URL contract | 0.3.0 | Next |
-| Standalone HTML self-attestation form | 0.4.0 | Planned |
+| Competency Submissions — SharePoint import workbook and URL contract | 0.3.0 | Done |
+| Standalone HTML self-attestation form | 0.4.0 | Next |
 | Canvas app integration | 0.5.0 | Planned |
 | Power Automate flows | 0.6.0 | Planned |
 | Production release | 1.0.0 | Planned |
@@ -49,9 +49,9 @@ dist/      Built deliverables (vX.Y.Z_*), also attached to GitHub Releases
 
 ## Documentation
 
-- [Plan of Action](docs/v0.2.0_PlanOfAction.md): architecture, deliverable specifications, roadmap, risks, open questions
+- [Plan of Action](docs/v0.3.0_PlanOfAction.md): architecture, deliverable specifications, roadmap, risks, open questions
 - [Project Conventions](docs/project/v0.1.2_ProjectConventions.md): versioning, file naming, archive, privacy and release rules
-- [Decision Log](docs/project/v0.2.0_DecisionLog.md) · [Source Data Analysis](docs/data/v0.1.1_SourceDataAnalysis.md) · [Changelog](CHANGELOG.md)
+- [Decision Log](docs/project/v0.3.0_DecisionLog.md) · [Source Data Analysis](docs/data/v0.1.1_SourceDataAnalysis.md) · [Changelog](CHANGELOG.md)
 - Project page: [`docs/index.html`](docs/index.html) (published with GitHub Pages)
 
 ## Competency catalog (v0.2.0)
@@ -63,8 +63,17 @@ dist/      Built deliverables (vX.Y.Z_*), also attached to GitHub Releases
 
   ```powershell
   py -3 scripts/python/build_catalog.py; py -3 scripts/python/build_sp_catalog_workbook.py
+  py -3 scripts/python/build_sp_submissions_workbook.py; py -3 scripts/python/url_contract.py
   .venv\Scripts\python.exe -m pytest -q tests/python; node --test tests/js/provision.test.mjs
   ```
+
+## Submissions list and URL contract (v0.3.0)
+
+- SharePoint list `HASCompetencySubmissions`:
+  - the [import workbook](dist/v0.3.0_SP_HASCompetencySubmissions_Import.xlsx), which includes the column dictionary with Power Fx and flow sources
+  - the [provisioning script](dist/v0.3.0_SP_HASCompetencySubmissions_Provision.js) (structure only)
+  - the [schema](src/sharePoint/v0.3.0_HASCompetencySubmissions_Schema.json)
+- [URL parameter contract `pv=1`](docs/architecture/v0.3.0_UrlParameterContract.md) and its [test vectors](tests/fixtures/v0.3.0_UrlContractVectors.json), with the reference implementation `scripts/python/url_contract.py`.
 
 ## Contributing (humans and AI agents)
 

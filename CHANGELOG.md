@@ -9,6 +9,66 @@ All notable public-facing changes to **509 HAS Auto-Competencies** are documente
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-10
+
+_Logged 2026-12-10 16:55 -05:00 (America/New_York) - Competency Submissions list, URL parameter contract and test vectors (Phase 3; change set started 16:10 -05:00)_
+
+### Added
+
+- End-of-day progress log `docs/project/2026.12.10_ProgressLog.md`: change sets 0.1.1–0.3.0, deliverable status, open owner items and the plan for the next session.
+- **D3 deliverable: SharePoint Competency Submissions list** (`HASCompetencySubmissions`). One item per employee self-attestation: 181 typed columns (D-019) in groups A–O.
+  - **Identity and control.**
+  - **Demographics:** Office365Users snapshots of the employee, supervisor and trainer, each with a Person column.
+  - **Classroom training** and **employee submission**.
+  - **Trainer and supervisor Approvals:** notified, received, signed (date/time), decision, comments, responder and approval ID.
+  - **Results:** counts (including unanswered), overall result, NAT and unanswered keys, readable NAT summary.
+  - **Per-skill payload:** response string, JSON, an HTML skills report and the catalog reference link.
+  - **Summaries:** 25 per-system results and 3 per-topic summaries.
+  - **Education plan** (form Part 3).
+  - **10 years of annual recertification:** due date, notified, employee signed, supervisor signed and optional re-attestation per year, plus the next due date and state.
+  - **Audit columns.**
+
+  Its files:
+  - `dist/v0.3.0_SP_HASCompetencySubmissions_Import.xlsx`, with these sheets:
+    - `README`
+    - `CompetencySubmissions`: the import table, with 2 synthetic TEST rows
+    - `ColumnDictionary`: group, type, flags, choices, owner (App or Flow), URL parameter, Power Fx/flow source and `SchemaXml`
+    - `Choices`, `RowSizeBudget`, `Views` and `MigrationMap`
+  - `dist/v0.3.0_SP_HASCompetencySubmissions_Provision.js`: a browser-console script that creates the list, columns, indexes and 6 views, and never touches items.
+  - `src/sharePoint/v0.3.0_HASCompetencySubmissions_Schema.json`: the list schema.
+
+  The estimated row size is about 3,941 bytes (51% of the usable ~7,700), with 5 lookup columns.
+- **URL parameter contract `pv=1`** (`docs/architecture/v0.3.0_UrlParameterContract.md`):
+  - parameters, the run-length response encoding `rle-v1`, the comment-fitting algorithm for the 2,000-character link budget, app-side reading and validation, and versioning
+  - new parameters `ch` (catalog hash prefix) and `nu` (unanswered count)
+  - reference implementation in `scripts/python/url_contract.py`
+  - 20 shared test vectors generated from the catalog in `tests/fixtures/v0.3.0_UrlContractVectors.json`; the HTML form and the app must reproduce them
+- New builders and modules:
+  - `scripts/python/sp_schema.py`: generic SharePoint column model with `SchemaXml` for every type, naming checks and the row-size estimate
+  - `scripts/python/submissions_model.py`: the column dictionary, views and migration map
+  - `scripts/python/build_sp_submissions_workbook.py`
+  - VS Code tasks for both builders
+- Tests: `tests/python/test_submissions.py` and `tests/python/test_url_contract.py`. The Python suite now has 35 tests.
+- Decisions D-025 to D-030 in `docs/project/v0.3.0_DecisionLog.md`. They record the owner's answers to Q-02, Q-07, Q-08, Q-09, Q-10, Q-11 and Q-19:
+  - Approvals routing
+  - Notified and Received dates
+  - unanswered skills allowed
+  - recertification on the classroom-date anniversary, with an optional linked re-attestation
+  - no per-skill list
+  - the implementation choices
+
+### Changed
+
+- Re-versioned the plan and decision log to `docs/v0.3.0_PlanOfAction.md` and `docs/project/v0.3.0_DecisionLog.md`. All references were updated. In the plan:
+  - Section 4.3 (lifecycle) and the sequence diagram follow the Approvals design.
+  - Section 7 documents the implemented submissions list.
+  - Section 8 points to the contract and adds `ch`, `nu` and unanswered skills.
+  - The section 9.4 SUBMIT FORM sketch uses the typed names and writes the recert due dates.
+  - Section 10 describes the Approvals and annual-recertification flows.
+  - Phase 3 is marked done, the questions in section 18 are resolved, section 19 lists the next steps, and Appendix C has the computed budget.
+- These files describe the new deliverables and commands: `README.md`, `docs/index.html`, `docs/README.md`, `AGENTS.md`, and the READMEs in `src/sharePoint/`, `dist/`, `tests/` and `scripts/`.
+- `.github/instructions/power-automate.instructions.md`: Approvals is now a required connector for signatures, and the naming examples follow the new flows (`CompSub-01-Routing`, `CompSub-03-AnnualRecert`).
+
 ## [0.2.0] - 2026-12-10
 
 _Logged 2026-12-10 15:51 -05:00 (America/New_York) - Competency catalog cleanup, canonical catalog and SharePoint catalog workbook (Phase 2; change set started 14:17 -05:00)_
@@ -154,6 +214,7 @@ _Logged 2026-12-10 10:42 -05:00 (America/New_York) - Baseline captured by the pr
 
 - Baseline state before any agent work. The owner downloaded canvas app *509 HAS Competency Checklist App* v0.1.0 (Power Apps GCC), unpacked it with the Power Platform CLI, and placed the source inputs (official checklist form, competency listing spreadsheet) and two design-reference templates in the workspace. All of these are local-only and not published.
 
-[Unreleased]: https://github.com/KCoderVA/auto-competencies/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/KCoderVA/auto-competencies/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/KCoderVA/auto-competencies/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/KCoderVA/auto-competencies/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/KCoderVA/auto-competencies/releases/tag/v0.1.2

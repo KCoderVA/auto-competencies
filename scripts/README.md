@@ -19,6 +19,10 @@
 | `catalog_model.py` | Shared catalog model: master workbook loader and validator, typed SharePoint columns (D-019), roles, verification codes, link sanitizer, canonical JSON and hash |
 | `build_catalog.py` | Master workbook → canonical catalog JSON/CSV, change log, build report and the immutable catalog reference page in `docs/catalog/` |
 | `build_sp_catalog_workbook.py` | Canonical catalog → SharePoint import workbook, list schema and browser-console provisioning script (`templates/provision-sharepoint-list.js`) |
+| `sp_schema.py` | Generic SharePoint list column model: `SchemaXml` for every column type, naming checks (D-019), row-size estimate |
+| `submissions_model.py` | Column dictionary of the submissions list (groups A–O, choices, views, migration map) |
+| `build_sp_submissions_workbook.py` | Submissions list workbook, schema and provisioning script (structure only, no items) |
+| `url_contract.py` | Reference implementation of the URL parameter contract (`pv=1`, `rle-v1`) and generator of the shared test vectors |
 | `migrate_source_listing.py` | One-time v0.2.0 migration of the archived original listing into the improved master, with a row-by-row change log |
 | `analyze_source_inputs.py` | Profile and reconcile the local-only source inputs (redacted output) |
 | `requirements.txt` / `requirements-dev.txt` | `openpyxl`, `python-docx` / plus `pytest` |
@@ -29,6 +33,8 @@ Examples:
 pwsh scripts/powershell/Test-RepoHygiene.ps1
 py -3 scripts/python/build_catalog.py --check
 py -3 scripts/python/build_sp_catalog_workbook.py
+py -3 scripts/python/build_sp_submissions_workbook.py
+py -3 scripts/python/url_contract.py --check
 ```
 
 Install packages only inside the workspace:

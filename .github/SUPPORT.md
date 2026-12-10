@@ -2,7 +2,7 @@
 
 | Need | Where |
 |---|---|
-| How the project works, roadmap, open questions | [Plan of Action](../docs/v0.2.0_PlanOfAction.md) |
+| How the project works, roadmap, open questions | [Plan of Action](../docs/v0.3.0_PlanOfAction.md) |
 | Rules for contributing (versioning, archive, privacy) | [CONTRIBUTING](CONTRIBUTING.md) and [AGENTS.md](../AGENTS.md) |
 | Bug in the HTML form, app, lists, flows or scripts | Open a **Bug report** issue |
 | Idea or enhancement | Open a **Feature request** issue |

@@ -5,10 +5,10 @@ description: "Power Automate flow rules: standard connectors, naming, error hand
 
 # Power Automate flows
 
-**Spec:** [Plan of Action §10](../../docs/v0.2.0_PlanOfAction.md#10-power-automate-flows-plan).
+**Spec:** [Plan of Action §10](../../docs/v0.3.0_PlanOfAction.md#10-power-automate-flows-plan).
 
-- **Standard connectors only:** SharePoint, Office 365 Outlook, Office 365 Users, Microsoft Teams, the Power Apps (V2) trigger and optionally Approvals. No HTTP triggers, premium connectors or Dataverse tables.
-- **Naming:** `CompSub-NN-Purpose` (for example `CompSub-01-OnSubmit`). Power Apps references the flow without hyphens (`CompSub01OnSubmit`).
+- **Standard connectors only:** SharePoint, Approvals (all signatures, D-025), Office 365 Outlook, Office 365 Users, Microsoft Teams and the Power Apps (V2) trigger. No HTTP triggers, premium connectors or Dataverse tables.
+- **Naming:** `CompSub-NN-Purpose`, for example `CompSub-01-Routing` (SharePoint *When an item is created*) or `CompSub-03-AnnualRecert` (daily recurrence). A flow called from Power Apps is referenced without hyphens (`CompSub05Example`).
 - Use **connection references**, owned by a service or shared account where policy allows.
 - **Structure:** `Scope` blocks for Try / Catch (run after *has failed* or *timed out*) / Finally. The Catch block notifies the owner with the run URL.
 - **Idempotency:** look up the item by `SubmissionGuid`, and update only when the status transition is valid. Never create duplicate rows on retry.

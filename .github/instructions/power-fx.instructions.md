@@ -5,7 +5,7 @@ description: "Canvas app (Power Fx / .pa.yaml) rules: sync first, archive, Param
 
 # Canvas app (Power Apps GCC) rules
 
-**Spec:** [Plan of Action §8–§9](../../docs/v0.2.0_PlanOfAction.md#9-canvas-app-integration-plan).
+**Spec:** [Plan of Action §8–§9](../../docs/v0.3.0_PlanOfAction.md#9-canvas-app-integration-plan).
 
 ## Before editing
 

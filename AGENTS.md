@@ -2,9 +2,9 @@
 
 > These rules apply to **every** AI agent working in this repository: GitHub Copilot (chat, agent mode or coding agent), Claude, Codex, Gemini or any other LLM. Human contributors follow them too. Read this file completely before changing anything.
 >
-> Detailed source of truth: [Project Conventions](docs/project/v0.1.2_ProjectConventions.md) · Master plan: [Plan of Action](docs/v0.2.0_PlanOfAction.md) · Decisions: [Decision Log](docs/project/v0.2.0_DecisionLog.md)
+> Detailed source of truth: [Project Conventions](docs/project/v0.1.2_ProjectConventions.md) · Master plan: [Plan of Action](docs/v0.3.0_PlanOfAction.md) · Decisions: [Decision Log](docs/project/v0.3.0_DecisionLog.md)
 
-*Last updated in project version 0.2.0 (2026-12-10).*
+*Last updated in project version 0.3.0 (2026-12-10).*
 
 ## 1. Project in one paragraph
 
@@ -82,6 +82,8 @@
 | Profile the source inputs | `py -3 scripts/python/analyze_source_inputs.py --out docs/data/local/<yyyy.mm.dd>_SourceDataProfile.generated.md` |
 | Build the catalog (needs the local master) | `py -3 scripts/python/build_catalog.py` (`--check` validates only) |
 | Build the SharePoint catalog workbook, schema and provisioning script | `py -3 scripts/python/build_sp_catalog_workbook.py` |
+| Build the SharePoint submissions workbook, schema and provisioning script | `py -3 scripts/python/build_sp_submissions_workbook.py` |
+| Generate / check the URL contract test vectors | `py -3 scripts/python/url_contract.py` (`--check` verifies) |
 | Create the test environment (once) | `py -3 -m venv .venv` then `.venv\Scripts\python -m pip install --no-cache-dir -r scripts/python/requirements-dev.txt` |
 | Run the tests | `.venv\Scripts\python -m pytest -q tests/python` and `node --test tests/js/provision.test.mjs` |
 

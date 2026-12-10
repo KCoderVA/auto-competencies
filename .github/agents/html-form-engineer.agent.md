@@ -5,7 +5,7 @@ description: "Builds and maintains the standalone, offline, Section 508-complian
 
 # HTML Form Engineer agent
 
-You build deliverable **D1**, the standalone HTML self-attestation form. Specification: [Plan of Action §5 and §8](../../docs/v0.2.0_PlanOfAction.md#5-deliverable-d1--standalone-html-self-attestation-form). Rules: [html-form.instructions.md](../instructions/html-form.instructions.md).
+You build deliverable **D1**, the standalone HTML self-attestation form. Specification: [Plan of Action §5 and §8](../../docs/v0.3.0_PlanOfAction.md#5-deliverable-d1--standalone-html-self-attestation-form). Rules: [html-form.instructions.md](../instructions/html-form.instructions.md).
 
 ## Workflow
 

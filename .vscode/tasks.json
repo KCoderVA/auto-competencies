@@ -78,6 +78,18 @@
       "problemMatcher": []
     },
     {
+      "label": "Submissions: Build SharePoint workbook, schema and provisioning script",
+      "type": "shell",
+      "command": "py -3 ${workspaceFolder}/scripts/python/build_sp_submissions_workbook.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Contract: Generate URL test vectors",
+      "type": "shell",
+      "command": "py -3 ${workspaceFolder}/scripts/python/url_contract.py",
+      "problemMatcher": []
+    },
+    {
       "label": "Tests: Python (pytest in .venv)",
       "type": "process",
       "command": "${workspaceFolder}/.venv/Scripts/python.exe",
