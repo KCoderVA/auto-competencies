@@ -2,9 +2,9 @@
 
 > These rules apply to **every** AI agent working in this repository: GitHub Copilot (chat, agent mode or coding agent), Claude, Codex, Gemini or any other LLM. Human contributors follow them too. Read this file completely before changing anything.
 >
-> Detailed source of truth: [Project Conventions](docs/project/v0.1.2_ProjectConventions.md) · Master plan: [Plan of Action](docs/v0.1.2_PlanOfAction.md) · Decisions: [Decision Log](docs/project/v0.1.2_DecisionLog.md)
+> Detailed source of truth: [Project Conventions](docs/project/v0.1.2_ProjectConventions.md) · Master plan: [Plan of Action](docs/v0.2.0_PlanOfAction.md) · Decisions: [Decision Log](docs/project/v0.2.0_DecisionLog.md)
 
-*Last updated in project version 0.1.1 (2026-12-10).*
+*Last updated in project version 0.2.0 (2026-12-10).*
 
 ## 1. Project in one paragraph
 
@@ -58,16 +58,16 @@
 
 | Path | Contents |
 |---|---|
-| `docs/` | `index.html` (public page), the plan, and the `project/` (conventions, decisions) and `data/` (analysis) folders. `source/` holds the local-only originals. |
-| `src/data/` | Canonical **sanitized** catalog data, generated from the local-only inputs |
+| `docs/` | `index.html` (public page), the plan, and the `project/` (conventions, decisions), `data/` (analysis) and `catalog/` (immutable catalog reference pages) folders. `source/` holds the local-only originals and the catalog master workbook. |
+| `src/data/` | Canonical **sanitized** catalog data (`catalog/vX.Y.Z_CompetencyCatalog.json` and `.csv`, change log, build report), generated from the local-only master |
 | `src/html/` | Source for the standalone HTML self-attestation form |
-| `src/sharePoint/` | List schemas, column maps (`field_N` internal names) and view definitions |
+| `src/sharePoint/` | List schemas (exact internal names, `SchemaXml`, views) and, if *Create list from Excel* was used, column maps |
 | `src/powerApps/` | Canvas app. Raw artifacts are local-only; sanitized `.pa.yaml` sources may be committed later (D-006). |
 | `src/powerAutomate/` | Flow designs, message templates, sanitized exports |
 | `scripts/powershell/` | Versioning, archiving, re-versioning, release notes, repository hygiene |
-| `scripts/python/` | Source analysis, then (later) the catalog, workbook and HTML builders |
-| `tests/` | Python tests, HTML end-to-end and accessibility tests, contract fixtures, manual test scripts |
-| `dist/` | Built deliverables (`vX.Y.Z_*.html`, `vX.Y.Z_*.xlsx`), attached to GitHub Releases |
+| `scripts/python/` | Source analysis, the one-time catalog migration, and the catalog and SharePoint workbook builders (the HTML builder comes later) |
+| `tests/` | Python tests (`tests/python/`, pytest), JavaScript tests (`tests/js/`, Node test runner); later HTML end-to-end and accessibility tests, contract fixtures and manual test scripts |
+| `dist/` | Built deliverables (`vX.Y.Z_*.xlsx`, `vX.Y.Z_*.js`, later `vX.Y.Z_*.html`), attached to GitHub Releases |
 | `archive/` | **Local-only** mirror of superseded file states (git-ignored) |
 
 ## 5. Commands
@@ -80,6 +80,10 @@
 | Re-version a file | `pwsh scripts/powershell/Rename-VersionedFile.ps1 -Path <file> [-WhatIf]` |
 | Release notes for a version | `pwsh scripts/powershell/Get-ReleaseNotes.ps1 -Version 0.1.1` |
 | Profile the source inputs | `py -3 scripts/python/analyze_source_inputs.py --out docs/data/local/<yyyy.mm.dd>_SourceDataProfile.generated.md` |
+| Build the catalog (needs the local master) | `py -3 scripts/python/build_catalog.py` (`--check` validates only) |
+| Build the SharePoint catalog workbook, schema and provisioning script | `py -3 scripts/python/build_sp_catalog_workbook.py` |
+| Create the test environment (once) | `py -3 -m venv .venv` then `.venv\Scripts\python -m pip install --no-cache-dir -r scripts/python/requirements-dev.txt` |
+| Run the tests | `.venv\Scripts\python -m pytest -q tests/python` and `node --test tests/js/provision.test.mjs` |
 
 The same commands are available as VS Code tasks (`.vscode/tasks.json`).
 

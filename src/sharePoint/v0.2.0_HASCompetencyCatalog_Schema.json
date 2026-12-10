@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "projectVersion": "0.2.0",
+  "catalogVersion": "2026.12.10",
+  "list": {
+    "title": "HASCompetencyCatalog",
+    "description": "HAS competency catalog: one item per skill (typed developer column names, decision D-019).",
+    "baseTemplate": 100,
+    "enableVersioning": true
+  },
+  "title": {
+    "name": "Title",
+    "description": "SkillKey: stable, never reused ID of the skill, e.g. CPRS-CON-003. Built-in column.",
+    "indexed": true,
+    "unique": true
+  },
+  "fields": [
+    {
+      "name": "ResponseIndex_num",
+      "type": "Number",
+      "typeLabel": "Number",
+      "required": true,
+      "indexed": true,
+      "unique": true,
+      "maxLength": null,
+      "description": "Position of the skill in the URL response string (1..N). Append-only, never reused.",
+      "schemaXml": "<Field Type=\"Number\" Name=\"ResponseIndex_num\" StaticName=\"ResponseIndex_num\" DisplayName=\"ResponseIndex_num\" Description=\"Position of the skill in the URL response string (1..N). Append-only, never reused.\" Required=\"TRUE\" Decimals=\"0\" Min=\"0\" Indexed=\"TRUE\" EnforceUniqueValues=\"TRUE\" />"
+    },
+    {
+      "name": "SortOrder_num",
+      "type": "Number",
+      "typeLabel": "Number",
+      "required": true,
+      "indexed": true,
+      "unique": false,
+      "maxLength": null,
+      "description": "Global display order (gaps of 10).",
+      "schemaXml": "<Field Type=\"Number\" Name=\"SortOrder_num\" StaticName=\"SortOrder_num\" DisplayName=\"SortOrder_num\" Description=\"Global display order (gaps of 10).\" Required=\"TRUE\" Decimals=\"0\" Min=\"0\" Indexed=\"TRUE\" />"
+    },
+    {
+      "name": "StepNumber_num",
+      "type": "Number",
+      "typeLabel": "Number",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Step number within the topic (display).",
+      "schemaXml": "<Field Type=\"Number\" Name=\"StepNumber_num\" StaticName=\"StepNumber_num\" DisplayName=\"StepNumber_num\" Description=\"Step number within the topic (display).\" Required=\"TRUE\" Decimals=\"0\" Min=\"0\" />"
+    },
+    {
+      "name": "SkillText_mtext",
+      "type": "Note",
+      "typeLabel": "Multiple lines of text (plain)",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 63999,
+      "description": "Full activity/skill text; line breaks preserved.",
+      "schemaXml": "<Field Type=\"Note\" Name=\"SkillText_mtext\" StaticName=\"SkillText_mtext\" DisplayName=\"SkillText_mtext\" Description=\"Full activity/skill text; line breaks preserved.\" Required=\"TRUE\" NumLines=\"6\" RichText=\"FALSE\" AppendOnly=\"FALSE\" />"
+    },
+    {
+      "name": "SkillTextShort_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Display-safe text, at most 255 characters (ellipsis when shortened).",
+      "schemaXml": "<Field Type=\"Text\" Name=\"SkillTextShort_text\" StaticName=\"SkillTextShort_text\" DisplayName=\"SkillTextShort_text\" Description=\"Display-safe text, at most 255 characters (ellipsis when shortened).\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "SystemCode_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": true,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Software/system code, e.g. CPRS.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"SystemCode_text\" StaticName=\"SystemCode_text\" DisplayName=\"SystemCode_text\" Description=\"Software/system code, e.g. CPRS.\" Required=\"TRUE\" MaxLength=\"255\" Indexed=\"TRUE\" />"
+    },
+    {
+      "name": "SystemName_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Software/system name, e.g. CPRS.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"SystemName_text\" StaticName=\"SystemName_text\" DisplayName=\"SystemName_text\" Description=\"Software/system name, e.g. CPRS.\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "SystemOrder_num",
+      "type": "Number",
+      "typeLabel": "Number",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Display order of the system.",
+      "schemaXml": "<Field Type=\"Number\" Name=\"SystemOrder_num\" StaticName=\"SystemOrder_num\" DisplayName=\"SystemOrder_num\" Description=\"Display order of the system.\" Required=\"TRUE\" Decimals=\"0\" Min=\"0\" />"
+    },
+    {
+      "name": "TopicCode_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": true,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Topic code, e.g. CPRS-CON.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"TopicCode_text\" StaticName=\"TopicCode_text\" DisplayName=\"TopicCode_text\" Description=\"Topic code, e.g. CPRS-CON.\" Required=\"TRUE\" MaxLength=\"255\" Indexed=\"TRUE\" />"
+    },
+    {
+      "name": "TopicName_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Competency topic name, e.g. CPRS: Consults.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"TopicName_text\" StaticName=\"TopicName_text\" DisplayName=\"TopicName_text\" Description=\"Competency topic name, e.g. CPRS: Consults.\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "TopicOrder_num",
+      "type": "Number",
+      "typeLabel": "Number",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Display order of the topic within the catalog.",
+      "schemaXml": "<Field Type=\"Number\" Name=\"TopicOrder_num\" StaticName=\"TopicOrder_num\" DisplayName=\"TopicOrder_num\" Description=\"Display order of the topic within the catalog.\" Required=\"TRUE\" Decimals=\"0\" Min=\"0\" />"
+    },
+    {
+      "name": "SubtopicCode_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Sub-topic code, e.g. EPAS-REQ.04 (blank when the topic has no sub-topics).",
+      "schemaXml": "<Field Type=\"Text\" Name=\"SubtopicCode_text\" StaticName=\"SubtopicCode_text\" DisplayName=\"SubtopicCode_text\" Description=\"Sub-topic code, e.g. EPAS-REQ.04 (blank when the topic has no sub-topics).\" Required=\"FALSE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "SubtopicName_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Sub-topic name (blank when the topic has no sub-topics).",
+      "schemaXml": "<Field Type=\"Text\" Name=\"SubtopicName_text\" StaticName=\"SubtopicName_text\" DisplayName=\"SubtopicName_text\" Description=\"Sub-topic name (blank when the topic has no sub-topics).\" Required=\"FALSE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "SubtopicOrder_num",
+      "type": "Number",
+      "typeLabel": "Number",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Display order of the sub-topic within its topic.",
+      "schemaXml": "<Field Type=\"Number\" Name=\"SubtopicOrder_num\" StaticName=\"SubtopicOrder_num\" DisplayName=\"SubtopicOrder_num\" Description=\"Display order of the sub-topic within its topic.\" Required=\"FALSE\" Decimals=\"0\" Min=\"0\" />"
+    },
+    {
+      "name": "TargetRoles_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Readable role scope: All, or e.g. Enrollment; AOD; Supervisor.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"TargetRoles_text\" StaticName=\"TargetRoles_text\" DisplayName=\"TargetRoles_text\" Description=\"Readable role scope: All, or e.g. Enrollment; AOD; Supervisor.\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "ScopeAll_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when the skill is tagged All (core competency for every role).",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"ScopeAll_bool\" StaticName=\"ScopeAll_bool\" DisplayName=\"ScopeAll_bool\" Description=\"Yes when the skill is tagged All (core competency for every role).\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "ScopeScheduler_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when the skill is in scope for the Scheduler role.",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"ScopeScheduler_bool\" StaticName=\"ScopeScheduler_bool\" DisplayName=\"ScopeScheduler_bool\" Description=\"Yes when the skill is in scope for the Scheduler role.\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "ScopeEnrollment_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when the skill is in scope for the Enrollment role.",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"ScopeEnrollment_bool\" StaticName=\"ScopeEnrollment_bool\" DisplayName=\"ScopeEnrollment_bool\" Description=\"Yes when the skill is in scope for the Enrollment role.\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "ScopeAOD_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when the skill is in scope for the AOD role.",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"ScopeAOD_bool\" StaticName=\"ScopeAOD_bool\" DisplayName=\"ScopeAOD_bool\" Description=\"Yes when the skill is in scope for the AOD role.\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "ScopeSupervisor_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when the skill is in scope for the Supervisor role.",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"ScopeSupervisor_bool\" StaticName=\"ScopeSupervisor_bool\" DisplayName=\"ScopeSupervisor_bool\" Description=\"Yes when the skill is in scope for the Supervisor role.\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "VerifyCodes_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Verification method codes, e.g. OB/D/V.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"VerifyCodes_text\" StaticName=\"VerifyCodes_text\" DisplayName=\"VerifyCodes_text\" Description=\"Verification method codes, e.g. OB/D/V.\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "VerifyText_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Verification methods in words, e.g. Observation; Demonstration; Verbalization.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"VerifyText_text\" StaticName=\"VerifyText_text\" DisplayName=\"VerifyText_text\" Description=\"Verification methods in words, e.g. Observation; Demonstration; Verbalization.\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "VerifyObservation_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when verified by observation (OB).",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"VerifyObservation_bool\" StaticName=\"VerifyObservation_bool\" DisplayName=\"VerifyObservation_bool\" Description=\"Yes when verified by observation (OB).\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "VerifyDemonstration_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when verified by demonstration (D).",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"VerifyDemonstration_bool\" StaticName=\"VerifyDemonstration_bool\" DisplayName=\"VerifyDemonstration_bool\" Description=\"Yes when verified by demonstration (D).\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "VerifyVerbalization_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Yes when verified by verbalization (V).",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"VerifyVerbalization_bool\" StaticName=\"VerifyVerbalization_bool\" DisplayName=\"VerifyVerbalization_bool\" Description=\"Yes when verified by verbalization (V).\" Required=\"FALSE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "SupportLink_url",
+      "type": "URL",
+      "typeLabel": "Hyperlink",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Sanitized supporting-document link (VA network) with a friendly description.",
+      "schemaXml": "<Field Type=\"URL\" Name=\"SupportLink_url\" StaticName=\"SupportLink_url\" DisplayName=\"SupportLink_url\" Description=\"Sanitized supporting-document link (VA network) with a friendly description.\" Required=\"FALSE\" Format=\"Hyperlink\" />"
+    },
+    {
+      "name": "IsActive_bool",
+      "type": "Boolean",
+      "typeLabel": "Yes/No",
+      "required": false,
+      "indexed": true,
+      "unique": false,
+      "maxLength": null,
+      "description": "No when the skill is retired (kept so older submissions still resolve).",
+      "schemaXml": "<Field Type=\"Boolean\" Name=\"IsActive_bool\" StaticName=\"IsActive_bool\" DisplayName=\"IsActive_bool\" Description=\"No when the skill is retired (kept so older submissions still resolve).\" Required=\"FALSE\" Indexed=\"TRUE\"><Default>0</Default></Field>"
+    },
+    {
+      "name": "CatalogVersion_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Catalog version of the last update of this row, e.g. 2026.12.10.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"CatalogVersion_text\" StaticName=\"CatalogVersion_text\" DisplayName=\"CatalogVersion_text\" Description=\"Catalog version of the last update of this row, e.g. 2026.12.10.\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "AddedInCatalog_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": true,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Catalog version in which the skill was introduced.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"AddedInCatalog_text\" StaticName=\"AddedInCatalog_text\" DisplayName=\"AddedInCatalog_text\" Description=\"Catalog version in which the skill was introduced.\" Required=\"TRUE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "RetiredInCatalog_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Catalog version in which the skill was retired (blank while active).",
+      "schemaXml": "<Field Type=\"Text\" Name=\"RetiredInCatalog_text\" StaticName=\"RetiredInCatalog_text\" DisplayName=\"RetiredInCatalog_text\" Description=\"Catalog version in which the skill was retired (blank while active).\" Required=\"FALSE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "SourceRow_num",
+      "type": "Number",
+      "typeLabel": "Number",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": null,
+      "description": "Row in the original 2026.12.10 listing (traceability).",
+      "schemaXml": "<Field Type=\"Number\" Name=\"SourceRow_num\" StaticName=\"SourceRow_num\" DisplayName=\"SourceRow_num\" Description=\"Row in the original 2026.12.10 listing (traceability).\" Required=\"FALSE\" Decimals=\"0\" Min=\"0\" />"
+    },
+    {
+      "name": "SourceFormSection_text",
+      "type": "Text",
+      "typeLabel": "Single line of text",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 255,
+      "description": "Matching section heading on the official checklist form.",
+      "schemaXml": "<Field Type=\"Text\" Name=\"SourceFormSection_text\" StaticName=\"SourceFormSection_text\" DisplayName=\"SourceFormSection_text\" Description=\"Matching section heading on the official checklist form.\" Required=\"FALSE\" MaxLength=\"255\" />"
+    },
+    {
+      "name": "ReviewNotes_mtext",
+      "type": "Note",
+      "typeLabel": "Multiple lines of text (plain)",
+      "required": false,
+      "indexed": false,
+      "unique": false,
+      "maxLength": 63999,
+      "description": "Cleanup notes and open review flags.",
+      "schemaXml": "<Field Type=\"Note\" Name=\"ReviewNotes_mtext\" StaticName=\"ReviewNotes_mtext\" DisplayName=\"ReviewNotes_mtext\" Description=\"Cleanup notes and open review flags.\" Required=\"FALSE\" NumLines=\"6\" RichText=\"FALSE\" AppendOnly=\"FALSE\" />"
+    }
+  ],
+  "views": [
+    {
+      "title": "By System and Topic",
+      "default": true,
+      "rowLimit": 100,
+      "query": "<GroupBy Collapse=\"TRUE\" GroupLimit=\"100\"><FieldRef Name=\"SystemName_text\" /><FieldRef Name=\"TopicName_text\" /></GroupBy><OrderBy><FieldRef Name=\"SortOrder_num\" Ascending=\"TRUE\" /></OrderBy><Where><Eq><FieldRef Name=\"IsActive_bool\" /><Value Type=\"Boolean\">1</Value></Eq></Where>",
+      "fields": [
+        "Title",
+        "StepNumber_num",
+        "SkillText_mtext",
+        "SubtopicName_text",
+        "TargetRoles_text",
+        "VerifyCodes_text",
+        "SupportLink_url"
+      ]
+    },
+    {
+      "title": "Supervisor Only",
+      "default": false,
+      "rowLimit": 100,
+      "query": "<OrderBy><FieldRef Name=\"SortOrder_num\" Ascending=\"TRUE\" /></OrderBy><Where><Eq><FieldRef Name=\"TargetRoles_text\" /><Value Type=\"Text\">Supervisor</Value></Eq></Where>",
+      "fields": [
+        "Title",
+        "TopicName_text",
+        "SkillText_mtext",
+        "VerifyCodes_text"
+      ]
+    },
+    {
+      "title": "Review Notes",
+      "default": false,
+      "rowLimit": 100,
+      "query": "<OrderBy><FieldRef Name=\"SortOrder_num\" Ascending=\"TRUE\" /></OrderBy><Where><IsNotNull><FieldRef Name=\"ReviewNotes_mtext\" /></IsNotNull></Where>",
+      "fields": [
+        "Title",
+        "TopicName_text",
+        "SkillText_mtext",
+        "ReviewNotes_mtext"
+      ]
+    }
+  ]
+}

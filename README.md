@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/KCoderVA/auto-competencies?include_prereleases&sort=semver)](https://github.com/KCoderVA/auto-competencies/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
-**Version:** `0.1.2` · **Status:** plan approved and repository published. Phase 2 (the competency catalog cleanup and SharePoint catalog workbook) is next. See the [Plan of Action](docs/v0.1.2_PlanOfAction.md).
+**Version:** `0.2.0` · **Status:** Phase 2 is done. The competency catalog has been cleaned up (622 skills, 39 topics), and the SharePoint catalog import workbook, provisioning script and reference page are published. The owner's catalog review is open. Next is Phase 3: the submissions list and the URL contract. See the [Plan of Action](docs/v0.2.0_PlanOfAction.md).
 
 ## How it works
 
@@ -29,8 +29,8 @@ flowchart LR
 |---|---|---|
 | Plan of action and repository scaffold | 0.1.1 | Done |
 | Owner decisions and GitHub publication | 0.1.2 | Done |
-| Competency Catalog — cleanup and SharePoint import workbook | 0.2.0 | Next |
-| Competency Submissions — SharePoint import workbook and URL contract | 0.3.0 | Planned |
+| Competency Catalog — cleanup and SharePoint import workbook | 0.2.0 | Done (owner review open) |
+| Competency Submissions — SharePoint import workbook and URL contract | 0.3.0 | Next |
 | Standalone HTML self-attestation form | 0.4.0 | Planned |
 | Canvas app integration | 0.5.0 | Planned |
 | Power Automate flows | 0.6.0 | Planned |
@@ -49,10 +49,22 @@ dist/      Built deliverables (vX.Y.Z_*), also attached to GitHub Releases
 
 ## Documentation
 
-- [Plan of Action](docs/v0.1.2_PlanOfAction.md): architecture, deliverable specifications, roadmap, risks, open questions
+- [Plan of Action](docs/v0.2.0_PlanOfAction.md): architecture, deliverable specifications, roadmap, risks, open questions
 - [Project Conventions](docs/project/v0.1.2_ProjectConventions.md): versioning, file naming, archive, privacy and release rules
-- [Decision Log](docs/project/v0.1.2_DecisionLog.md) · [Source Data Analysis](docs/data/v0.1.1_SourceDataAnalysis.md) · [Changelog](CHANGELOG.md)
+- [Decision Log](docs/project/v0.2.0_DecisionLog.md) · [Source Data Analysis](docs/data/v0.1.1_SourceDataAnalysis.md) · [Changelog](CHANGELOG.md)
 - Project page: [`docs/index.html`](docs/index.html) (published with GitHub Pages)
+
+## Competency catalog (v0.2.0)
+
+- [Catalog reference page 2026.12.10](docs/catalog/2026.12.10_CompetencyCatalog.html): every skill by system, topic and step, with a role filter ([live page](https://kcoderva.github.io/auto-competencies/catalog/2026.12.10_CompetencyCatalog.html))
+- Canonical data: [`src/data/catalog/`](src/data/catalog/) (JSON, CSV, change log, [build report](src/data/catalog/v0.2.0_CatalogBuildReport.md))
+- SharePoint list `HASCompetencyCatalog`: the [import workbook](dist/v0.2.0_SP_HASCompetencyCatalog_Import.xlsx) and the [provisioning script](dist/v0.2.0_SP_HASCompetencyCatalog_Provision.js), both also attached to the [release](https://github.com/KCoderVA/auto-competencies/releases). Steps are in [src/sharePoint/README.md](src/sharePoint/README.md).
+- Rebuild and test from the repository root. The catalog build needs the owner's local master workbook; the other commands run anywhere.
+
+  ```powershell
+  py -3 scripts/python/build_catalog.py; py -3 scripts/python/build_sp_catalog_workbook.py
+  .venv\Scripts\python.exe -m pytest -q tests/python; node --test tests/js/provision.test.mjs
+  ```
 
 ## Contributing (humans and AI agents)
 

@@ -1,0 +1,393 @@
+﻿Change No,Rule,Original Row,Skill Key,Change,Original Value,New Value,Review Needed
+1,R0,,,Original archived before any change: archive/docs/source/userInputs/2026.12.10_FullCompetencyListing.xlsx (SHA-256 f5bcbd53b400…). This workbook replaces it.,,,No
+2,R6,3,AUDC-001,Typo: AudiCARE -> AudioCARE.,Log into AudiCARE,Log into AudioCARE,No
+3,R15,30,CISC-004,Completed apparently truncated text 'Locate Stock' (Cisco Unified Intelligence Center Stock reports); also truncated on the official form.,Locate Stock,Locate Stock Reports,Yes
+4,R6,47,CPRS-CVR-008,Typo: Pone -> Phone.,Identify the following within Patient Inquiry screen: Temporary Mailing Address/Pone,Identify the following within Patient Inquiry screen: Temporary Mailing Address/Phone,No
+5,R14,91,CPRS-CVR-052,'How to Navigate to …' rewritten in the imperative style of its neighbors.,How to Navigate to Secure Message,Navigate to Secure Message,No
+6,R14,92,CPRS-CVR-053,'How to Navigate to …' rewritten in the imperative style of its neighbors.,How to Navigate to Calculator,Navigate to Calculator,No
+7,R14,93,CPRS-CVR-054,'How to Navigate to …' rewritten in the imperative style of its neighbors; Vista -> VistA.,How to Navigate to Vista WebMail,Navigate to VistA WebMail,No
+8,R14,95,CPRS-CVR-056,'How to Navigate to …' rewritten in the imperative style of its neighbors.,How to Navigate to Wristbands,Navigate to Wristbands,No
+9,R14,96,CPRS-CVR-057,'How to Navigate to …' rewritten in the imperative style of its neighbors.,How to Navigate to Group Notes,Navigate to Group Notes,No
+10,R14,98,CPRS-CVR-059,'How to Navigate to …' rewritten in the imperative style of its neighbors.,How to Navigate to CPRS Info Training,Navigate to CPRS Info Training,No
+11,R6,109,CPRS-MED-002,Capitalization: Non-Va -> Non-VA.,Identify Non-Va Medications,Identify Non-VA Medications,No
+12,R13,116,,Removed: Exact duplicate of row 112 'Identify View Orders Section' (the official form repeats it 4 times).,Identify View Orders Section,(removed),Yes
+13,R13,117,,Removed: Exact duplicate of row 112 'Identify View Orders Section' (the official form repeats it 4 times).,Identify View Orders Section,(removed),Yes
+14,R13,118,,Removed: Exact duplicate of row 112 'Identify View Orders Section' (the official form repeats it 4 times).,Identify View Orders Section,(removed),Yes
+15,R13,144,,Removed: Exact duplicate of row 143 'Demonstrate How to Create a New Progress Note from the Action Tab'.,Demonstrate How to Create a New Progress Note from the Action Tab,(removed),Yes
+16,R1,151,CPRS-NOT-022,Whitespace/bullets normalized.,What is an Erroneous Note? ,What is an Erroneous Note?,No
+17,R14,152,CPRS-NOT-023,Statement starts with an action verb.,How to request a corrected Erroneous Note,Demonstrate how to request a corrected Erroneous Note,No
+18,R1,198,CTM-002,Whitespace/bullets normalized.,Identify and Verbalize;  where the Consult Dashboard Icon is,Identify and Verbalize; where the Consult Dashboard Icon is,No
+19,R2,198,CTM-002,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Consult Dashboard Icon is,Identify and verbalize where the Consult Dashboard Icon is,No
+20,R1,199,CTM-003,Whitespace/bullets normalized.,Identify and Verbalize;  where the CITC Dashboard Icon is,Identify and Verbalize; where the CITC Dashboard Icon is,No
+21,R2,199,CTM-003,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the CITC Dashboard Icon is,Identify and verbalize where the CITC Dashboard Icon is,No
+22,R1,200,CTM-004,Whitespace/bullets normalized.,Identify and Verbalize;  where the Provider Dashboard Icon is,Identify and Verbalize; where the Provider Dashboard Icon is,No
+23,R2,200,CTM-004,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Provider Dashboard Icon is,Identify and verbalize where the Provider Dashboard Icon is,No
+24,R1,201,CTM-005,Whitespace/bullets normalized.,Identify and Verbalize;  where the Alert Dashboard Icon is,Identify and Verbalize; where the Alert Dashboard Icon is,No
+25,R2,201,CTM-005,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Alert Dashboard Icon is,Identify and verbalize where the Alert Dashboard Icon is,No
+26,R1,202,CTM-006,Whitespace/bullets normalized.,Identify and Verbalize;  where the RTC Dashboard Icon is,Identify and Verbalize; where the RTC Dashboard Icon is,No
+27,R2,202,CTM-006,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the RTC Dashboard Icon is,Identify and verbalize where the RTC Dashboard Icon is,No
+28,R1,203,CTM-007,Whitespace/bullets normalized.,Identify and Verbalize;  where the Appt. Dashboard Icon is,Identify and Verbalize; where the Appt. Dashboard Icon is,No
+29,R2,203,CTM-007,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Appt. Dashboard Icon is,Identify and verbalize where the Appt. Dashboard Icon is,No
+30,R1,204,CTM-008,Whitespace/bullets normalized.,Identify and Verbalize;  where the Patient Search Icon is,Identify and Verbalize; where the Patient Search Icon is,No
+31,R2,204,CTM-008,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Patient Search Icon is,Identify and verbalize where the Patient Search Icon is,No
+32,R1,205,CTM-009,Whitespace/bullets normalized.,Identify and Verbalize;  where the Bulletin Board Icon is,Identify and Verbalize; where the Bulletin Board Icon is,No
+33,R2,205,CTM-009,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Bulletin Board Icon is,Identify and verbalize where the Bulletin Board Icon is,No
+34,R1,206,CTM-010,Whitespace/bullets normalized.,Identify and Verbalize;  where the Admin Configuration Icon is,Identify and Verbalize; where the Admin Configuration Icon is,No
+35,R2,206,CTM-010,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Admin Configuration Icon is,Identify and verbalize where the Admin Configuration Icon is,No
+36,R1,207,CTM-011,Whitespace/bullets normalized.,Identify and Verbalize;  where the About Icon is,Identify and Verbalize; where the About Icon is,No
+37,R2,207,CTM-011,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the About Icon is,Identify and verbalize where the About Icon is,No
+38,R1,208,CTM-012,Whitespace/bullets normalized.,Identify and Verbalize;  where the Training Icon is,Identify and Verbalize; where the Training Icon is,No
+39,R2,208,CTM-012,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Training Icon is,Identify and verbalize where the Training Icon is,No
+40,R1,209,CTM-013,Whitespace/bullets normalized.,Identify and Verbalize;  where the Patient Flow Suite/CTM is,Identify and Verbalize; where the Patient Flow Suite/CTM is,No
+41,R2,209,CTM-013,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; where the Patient Flow Suite/CTM is,Identify and verbalize where the Patient Flow Suite/CTM is,No
+42,R1,216,CTM-020,Whitespace/bullets normalized.,Identify and Verbalize;  the column options for Consult/CITC/RTC Dashboards,Identify and Verbalize; the column options for Consult/CITC/RTC Dashboards,No
+43,R2,216,CTM-020,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; the column options for Consult/CITC/RTC Dashboards,Identify and verbalize the column options for Consult/CITC/RTC Dashboards,No
+44,R1,217,CTM-021,Whitespace/bullets normalized.,Identify and Verbalize;  the filter options for Consult/CITC/RTC Dashboards,Identify and Verbalize; the filter options for Consult/CITC/RTC Dashboards,No
+45,R2,217,CTM-021,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; the filter options for Consult/CITC/RTC Dashboards,Identify and verbalize the filter options for Consult/CITC/RTC Dashboards,No
+46,R1,225,DESK-SW-002,Whitespace/bullets normalized.,Verbalize;  the Options you have within VA Shortcuts,Verbalize; the Options you have within VA Shortcuts,No
+47,R2,225,DESK-SW-002,'Verbalize;' find/replace artifact removed.,Verbalize; the Options you have within VA Shortcuts,Verbalize the Options you have within VA Shortcuts,No
+48,R1,227,DESK-SW-004,Whitespace/bullets normalized.,Verbalize;  the options within the YourIT website ,Verbalize; the options within the YourIT website,No
+49,R2,227,DESK-SW-004,'Verbalize;' find/replace artifact removed.,Verbalize; the options within the YourIT website,Verbalize the options within the YourIT website,No
+50,R1,229,DESK-SW-006,Whitespace/bullets normalized.,Verbalize;  the options within the YourHR-Home website,Verbalize; the options within the YourHR-Home website,No
+51,R2,229,DESK-SW-006,'Verbalize;' find/replace artifact removed.,Verbalize; the options within the YourHR-Home website,Verbalize the options within the YourHR-Home website,No
+52,R1,231,DESK-SW-008,Whitespace/bullets normalized.,Verbalize;  the options within the Federal EHR Resource Center website,Verbalize; the options within the Federal EHR Resource Center website,No
+53,R2,231,DESK-SW-008,'Verbalize;' find/replace artifact removed.,Verbalize; the options within the Federal EHR Resource Center website,Verbalize the options within the Federal EHR Resource Center website,No
+54,R1,233,DESK-SW-010,Whitespace/bullets normalized.,Verbalize;  the options within the Software Center website,Verbalize; the options within the Software Center website,No
+55,R2,233,DESK-SW-010,'Verbalize;' find/replace artifact removed.,Verbalize; the options within the Software Center website,Verbalize the options within the Software Center website,No
+56,R1,243,DESK-OUT-006,Whitespace/bullets normalized.,Demonstrate task management and Conditional formatting for highlighting emails ,Demonstrate task management and Conditional formatting for highlighting emails,No
+57,R14,244,DESK-OUT-007,Statement starts with an action verb.,How to utilize Quick Steps,Demonstrate how to utilize Quick Steps,No
+58,R14,246,DESK-OUT-009,Statement starts with an action verb.,How to set up and search by Conversation View,Demonstrate how to set up and search by Conversation View,No
+59,R1,254,DESK-TMS-005,Whitespace/bullets normalized.,Demonstrate how to Call Someone ,Demonstrate how to Call Someone,No
+60,R1,284,EPAS-REQ-001,Whitespace/bullets normalized.,Type this link in your web browser: https://epas.r02.med.va.gov ,Type this link in your web browser: https://epas.r02.med.va.gov,No
+61,R3,285,EPAS-REQ-002,Verification: The official form verifies each Left-Hand Side Pane option by verbalization (V).,(blank),V,No
+62,R12,285,EPAS-REQ-002,"Heading-style row (blank verification) converted into a skill with verification V, as on the official form; typo Pain -> Pane.","Left Hand Side Pain Options:
+• Options for “Your Name”
+• Manage Document Collections and Types
+• Submit Document
+• Approve
+• My Documents – Documents I Approved, Documents I Rejected, Documents Others Submitted, Documents I can manage
+• Search
+• User Manual
+• Request Assistance","Verbalize the Left-Hand Side Pane options:
+• Options for “Your Name”
+• Manage Document Collections and Types
+• Submit Document
+• Approve
+• My Documents – Documents I Approved, Documents I Rejected, Documents Others Submitted, Documents I can manage
+• Search
+• User Manual
+• Request Assistance",Yes
+63,R1,288,EPAS-REQ-005,Whitespace/bullets normalized.,"Two main options:
+•	   Document: You can select Create Document and start from scratch without a template.
+•	   Templates: You can select or create a new template","Two main options:
+• Document: You can select Create Document and start from scratch without a template.
+• Templates: You can select or create a new template",No
+64,R12,289,,Became the sub-topic label 'Select Templates' (EPAS-REQ.02).,"Select ""Templates""",(not a skill),No
+65,R6,292,EPAS-REQ-008,Typo: filed -> field.,"In the “Template Name” filed type, “New HAS Scheduling Employee”","In the “Template Name” field, type “New HAS Scheduling Employee”",No
+66,R12,295,,"Became part of the sub-topic labels 'Request Screen – …' (EPAS-REQ.03, EPAS-REQ.04).",Within the Template: System Access Form – Request Screen,(not a skill),No
+67,R12,296,,Became the sub-topic label 'Request Screen – Request Section' (EPAS-REQ.03).,Request Section:,(not a skill),No
+68,R1,297,EPAS-REQ-011,Whitespace/bullets normalized.,"Options available for ""Action"":
+•	   New Account Creation
+•	   Modification of an Account
+•	   Intra-Facility Transfer
+•	   Re-Activation of an Account
+•	   Deactivation of an Account","Options available for ""Action"":
+• New Account Creation
+• Modification of an Account
+• Intra-Facility Transfer
+• Re-Activation of an Account
+• Deactivation of an Account",No
+69,R1,298,EPAS-REQ-012,Whitespace/bullets normalized.,"Options available for “Type of Employee”:
+•	   Contractor
+•	   DOD Staff
+•	   Fee Basis
+•	   Research Associate
+•	   Resident
+•	   States Vet’s Home
+•	   Student
+•	   Tenant
+•	   VA Staff
+•	   VBA
+•	   Volunteer
+•	   Without Compensation (WOC)
+•	   Work Study","Options available for “Type of Employee”:
+• Contractor
+• DOD Staff
+• Fee Basis
+• Research Associate
+• Resident
+• States Vet’s Home
+• Student
+• Tenant
+• VA Staff
+• VBA
+• Volunteer
+• Without Compensation (WOC)
+• Work Study",No
+70,R1,299,EPAS-REQ-013,Whitespace/bullets normalized.,"Options available for ""Deactivation Date"": Required if anything besides which field? ","Options available for ""Deactivation Date"": Required if anything besides which field?",No
+71,R6,306,EPAS-REQ-020,Apostrophe added (Supervisors -> Supervisor’s).,What goes into – Supervisors Email?,What goes into – Supervisor’s Email?,No
+72,R6,308,EPAS-REQ-022,Apostrophe added (Chiefs -> Chief’s).,What goes into – Chiefs Email?,What goes into – Chief’s Email?,No
+73,R1,310,EPAS-REQ-024,Whitespace/bullets normalized.,"What goes into – Service/Section: Note: for HAS,  “HEALTH ADMINISTRATION”","What goes into – Service/Section: Note: for HAS, “HEALTH ADMINISTRATION”",No
+74,R6,313,EPAS-REQ-027,"Typos: Advance -> Advanced, Formally -> Formerly; stray closing quote removed.","Options available for ""Duty Title"":
+• HAS Advance Medical Support Assistants type in all caps: ADV MED SUP ASSISTANT
+• HAS Lead Medical Support Assistants type in all caps: LEAD MEDICAL SUPPORT ASSISTANT
+• HAS Health Administrative Specialist on Duty type in all caps: HOD (Note: Formally known as “Administrative Officer on Duty / AOD”)’
+• HAS Health Benefits Advisors type in all caps: PROGRAM ASSISTANT
+• HAS Transportation Assistant type in all caps: TRANSPORTATION ASSISTANT
+• HAS Supervisory Program Specialist type in all caps: SUPERVISORY PROGRAM SPECIALIST
+• HAS Deputy Chief type in all caps: DEPUTY CHIEF/HAS
+• HAS Section Chief type in all caps: SECTION CHIEF/HAS","Options available for “Duty Title”:
+• HAS Advanced Medical Support Assistants type in all caps: ADV MED SUP ASSISTANT
+• HAS Lead Medical Support Assistants type in all caps: LEAD MEDICAL SUPPORT ASSISTANT
+• HAS Health Administrative Specialist on Duty type in all caps: HOD (Note: Formerly known as “Administrative Officer on Duty / AOD”)
+• HAS Health Benefits Advisors type in all caps: PROGRAM ASSISTANT
+• HAS Transportation Assistant type in all caps: TRANSPORTATION ASSISTANT
+• HAS Supervisory Program Specialist type in all caps: SUPERVISORY PROGRAM SPECIALIST
+• HAS Deputy Chief type in all caps: DEPUTY CHIEF/HAS
+• HAS Section Chief type in all caps: SECTION CHIEF/HAS",No
+75,R12,319,,Became part of the sub-topic labels 'Type of Access Screen – …' (EPAS-ACC.01 to EPAS-ACC.04).,Within the Template: System Access Form – Type of Access Screen,(not a skill),No
+76,R12,323,,Became the sub-topic label 'Type of Access Screen – VistA/CPRS/CAPRI' (EPAS-ACC.02).,VistA/CPRS/CAPRI:,(not a skill),No
+77,R1,328,EPAS-ACC-008,Whitespace/bullets normalized.,What goes into – Security Keys? ,What goes into – Security Keys?,No
+78,R1,334,EPAS-ACC-014,Whitespace/bullets normalized.,"What goes into – Copy VistA (Production) Setting to VistA (Test)? Note: If you select this option, all the menus and keys above will copy over. ","What goes into – Copy VistA (Production) Setting to VistA (Test)? Note: If you select this option, all the menus and keys above will copy over.",No
+79,R6,337,EPAS-ACC-017,Trailing colon replaced with a period.,Understand what goes into CPRS Order Menus:,Understand what goes into CPRS Order Menus.,No
+80,R1,342,EPAS-ACC-022,Whitespace/bullets normalized.,"Understand what “Person Class” is. Note: Select the 3 dots to open options and select. – Note: In the Veteran Health Administration (VHA) context, “Person Class” is a term used primarily in the provider domain of VistA to classify medical and clinical providers for billing, data reporting, and administrative tracking purposes. This is a part of the Provider Taxonomy. ","Understand what “Person Class” is. Note: Select the 3 dots to open options and select. – Note: In the Veteran Health Administration (VHA) context, “Person Class” is a term used primarily in the provider domain of VistA to classify medical and clinical providers for billing, data reporting, and administrative tracking purposes. This is a part of the Provider Taxonomy.",No
+81,R6,346,EPAS-ACC-026,Typo: Indentifier -> Identifier.,Understand what “National Provider Indentifier (NPI)” is.,Understand what “National Provider Identifier (NPI)” is.,No
+82,R2,348,EPAS-ACC-028,'Verbalize;' artifact removed; typo 'obtain if' -> 'obtain it'.,Identify and Verbalize; what type of Proof is needed and where to obtain if for Security and Privacy.,Identify and verbalize what type of proof is needed for Security and Privacy and where to obtain it.,No
+83,R12,351,,Became the sub-topic label 'Comments Section' (EPAS-ACC.07).,Within the Template: System Access Form – Comments Section,(not a skill),No
+84,R12,353,,Became the sub-topic label 'Instructions Section' (EPAS-ACC.08).,Within the Template: System Access Form – Instructions Section,(not a skill),No
+85,R1,355,EPAS-ACC-033,Whitespace/bullets normalized.,Identify what Human Resources will do and the role they partake in. ,Identify what Human Resources will do and the role they partake in.,No
+86,R14,382,ES-001,Statement starts with an action verb.,How to request access to ES,Demonstrate how to request access to ES,No
+87,R14,384,ES-003,Statement starts with an action verb.,How to Navigate ES,Demonstrate how to navigate ES,No
+88,R14,385,ES-004,Statement starts with an action verb.,How to create new records and upload documents (hardships) within ES,Demonstrate how to create new records and upload documents (hardships) within ES,No
+89,R1,386,ES-005,Whitespace/bullets normalized.,Locate the Enrollment System  (ES) Guidebook: Enrollment System Guidebook ,Locate the Enrollment System (ES) Guidebook: Enrollment System Guidebook,No
+90,R13,389,,Removed: Duplicate of row 390 (same Directive 1604 question without the quotation marks; also repeated on the official form).,According to VHA Directive 1604 – Data Entry requirements for Administrative Data: How many days do you have to ensure inconsistencies that prevent transmission of data to ES are corrected?,(removed),Yes
+91,R6,392,ES-010,Typo: entrees -> entries.,Identify the monthly review % or # of administrative data entrees required through random samples within ES.,Identify the monthly review % or # of administrative data entries required through random samples within ES.,No
+92,R1,399,HRS-005,Whitespace/bullets normalized.,Knowledge of and identify the HAS SharePoint Manager Guide: HAS SharePoint Manager Guide ,Knowledge of and identify the HAS SharePoint Manager Guide: HAS SharePoint Manager Guide,No
+93,R8,399,HRS-005,Link sanitized (personal identifier and tracking parameters removed).,https://dvagov.sharepoint.com/sites/VHAAUGHAS/Recruitment/Shared%20Documents/Forms/AllItems.aspx?[query removed],https://dvagov.sharepoint.com/sites/VHAAUGHAS/Recruitment/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FVHAAUGHAS%2FRecruitment%2FShared%20Documents%2FManager%20%20Guide,No
+94,R1,400,HRS-006,Whitespace/bullets normalized.,Knowledge of Job Aid – Update Filled Position Actions ,Knowledge of Job Aid – Update Filled Position Actions,No
+95,R14,401,HRS-007,Statement starts with an action verb.,How to submit an SF52 request for position update,Demonstrate how to submit an SF52 request for position update,No
+96,R13,405,,Removed: Exact duplicate of row 402 'Knowledge of Job Aid – Create New Position Action' (also repeated on the official form).,Knowledge of Job Aid – Create New Position Action,(removed),Yes
+97,R1,406,HRS-011,Whitespace/bullets normalized.,How to submit a request for recruitment ,How to submit a request for recruitment,No
+98,R14,406,HRS-011,Statement starts with an action verb.,How to submit a request for recruitment,Demonstrate how to submit a request for recruitment,No
+99,R1,430,ISS-011,Whitespace/bullets normalized.,Locate and Verbalize;  the options on the Home Screen within the “Getting Started with ISS”,Locate and Verbalize; the options on the Home Screen within the “Getting Started with ISS”,No
+100,R2,430,ISS-011,'Verbalize;' find/replace artifact removed.,Locate and Verbalize; the options on the Home Screen within the “Getting Started with ISS”,Locate and verbalize the options on the Home Screen within the “Getting Started with ISS”,No
+101,R1,431,ISS-012,Whitespace/bullets normalized.,Locate and Verbalize;  the options on the Home Screen within the “Help”,Locate and Verbalize; the options on the Home Screen within the “Help”,No
+102,R2,431,ISS-012,'Verbalize;' find/replace artifact removed.,Locate and Verbalize; the options on the Home Screen within the “Help”,Locate and verbalize the options on the Home Screen within the “Help”,No
+103,R1,432,ISS-013,Whitespace/bullets normalized.,Within the Patient Screen: Identify and Verbalize;  your options,Within the Patient Screen: Identify and Verbalize; your options,No
+104,R2,432,ISS-013,'Verbalize;' find/replace artifact removed.,Within the Patient Screen: Identify and Verbalize; your options,Within the Patient Screen: Identify and verbalize your options,No
+105,R1,433,ISS-014,Whitespace/bullets normalized.,Within the System Screen: Identify and Verbalize;  your options,Within the System Screen: Identify and Verbalize; your options,No
+106,R2,433,ISS-014,'Verbalize;' find/replace artifact removed.,Within the System Screen: Identify and Verbalize; your options,Within the System Screen: Identify and verbalize your options,No
+107,R1,434,ISS-015,Whitespace/bullets normalized.,Within the Activity Report Screen: Identify and Verbalize;  your options,Within the Activity Report Screen: Identify and Verbalize; your options,No
+108,R2,434,ISS-015,'Verbalize;' find/replace artifact removed.,Within the Activity Report Screen: Identify and Verbalize; your options,Within the Activity Report Screen: Identify and verbalize your options,No
+109,R1,435,ISS-016,Whitespace/bullets normalized.,Locate “My Account” and Select: Identify and Verbalize;  your options,Locate “My Account” and Select: Identify and Verbalize; your options,No
+110,R2,435,ISS-016,'Verbalize;' find/replace artifact removed.,Locate “My Account” and Select: Identify and Verbalize; your options,Locate “My Account” and Select: Identify and verbalize your options,No
+111,R6,441,KDEF-005,"Artifact: #COI# -> (COI), matching the neighboring items.",Identify and explain #COI# Community Opt-In,Identify and explain (COI) Community Opt-In,No
+112,R6,442,KDEF-006,"Artifact: #COO# -> (COO), matching the neighboring items.",Identify and explain #COO# Community Opt-Out,Identify and explain (COO) Community Opt-Out,No
+113,R6,444,KDEF-008,Typo: Edibility -> Eligibility (also on the official form).,What is HEC (Health Edibility Center),What is HEC (Health Eligibility Center),No
+114,R1,448,KDEF-012,Whitespace/bullets normalized.,Verbalize;  and explain the Consult Status of (p),Verbalize; and explain the Consult Status of (p),No
+115,R2,448,KDEF-012,'Verbalize;' find/replace artifact removed.,Verbalize; and explain the Consult Status of (p),Verbalize and explain the Consult Status of (p),No
+116,R1,449,KDEF-013,Whitespace/bullets normalized.,Verbalize;  and explain the Consult Status of (a),Verbalize; and explain the Consult Status of (a),No
+117,R2,449,KDEF-013,'Verbalize;' find/replace artifact removed.,Verbalize; and explain the Consult Status of (a),Verbalize and explain the Consult Status of (a),No
+118,R2,450,KDEF-014,'Verbalize;' artifact removed; wording aligned with the neighboring items.,Verbalize; and explain Consult Status of (s),Verbalize and explain the Consult Status of (s),No
+119,R2,451,KDEF-015,'Verbalize;' artifact removed; wording aligned with the neighboring items.,Verbalize; and explain Consult Status of (c),Verbalize and explain the Consult Status of (c),No
+120,R2,452,KDEF-016,'Verbalize;' artifact removed; wording aligned with the neighboring items.,Verbalize; and explain Consult Status of (x),Verbalize and explain the Consult Status of (x),No
+121,R2,453,KDEF-017,'Verbalize;' artifact removed; wording aligned with the neighboring items.,Verbalize; and explain Consult Status of (dc),Verbalize and explain the Consult Status of (dc),No
+122,R2,454,KDEF-018,'Verbalize;' artifact removed; wording aligned with the neighboring items.,Verbalize; and explain Consult Status of (pr),Verbalize and explain the Consult Status of (pr),No
+123,R1,455,KDEF-019,Whitespace/bullets normalized.,Verbalize;  and explain priority group 1,Verbalize; and explain priority group 1,No
+124,R2,455,KDEF-019,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 1,Verbalize and explain priority group 1,No
+125,R1,456,KDEF-020,Whitespace/bullets normalized.,Verbalize;  and explain priority group 2,Verbalize; and explain priority group 2,No
+126,R2,456,KDEF-020,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 2,Verbalize and explain priority group 2,No
+127,R1,457,KDEF-021,Whitespace/bullets normalized.,Verbalize;  and explain priority group 3,Verbalize; and explain priority group 3,No
+128,R2,457,KDEF-021,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 3,Verbalize and explain priority group 3,No
+129,R1,458,KDEF-022,Whitespace/bullets normalized.,Verbalize;  and explain priority group 4,Verbalize; and explain priority group 4,No
+130,R2,458,KDEF-022,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 4,Verbalize and explain priority group 4,No
+131,R1,459,KDEF-023,Whitespace/bullets normalized.,Verbalize;  and explain priority group 5,Verbalize; and explain priority group 5,No
+132,R2,459,KDEF-023,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 5,Verbalize and explain priority group 5,No
+133,R1,460,KDEF-024,Whitespace/bullets normalized.,Verbalize;  and explain priority group 6,Verbalize; and explain priority group 6,No
+134,R2,460,KDEF-024,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 6,Verbalize and explain priority group 6,No
+135,R1,461,KDEF-025,Whitespace/bullets normalized.,Verbalize;  and explain priority group 7,Verbalize; and explain priority group 7,No
+136,R2,461,KDEF-025,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 7,Verbalize and explain priority group 7,No
+137,R1,462,KDEF-026,Whitespace/bullets normalized.,Verbalize;  and explain priority group 8,Verbalize; and explain priority group 8,No
+138,R2,462,KDEF-026,'Verbalize;' find/replace artifact removed.,Verbalize; and explain priority group 8,Verbalize and explain priority group 8,No
+139,R1,463,KDEF-027,Whitespace/bullets normalized.,Verbalize;  the ICARE Values,Verbalize; the ICARE Values,No
+140,R2,463,KDEF-027,'Verbalize;' find/replace artifact removed.,Verbalize; the ICARE Values,Verbalize the ICARE Values,No
+141,R14,472,PATS-004,Statement starts with an action verb.,How to reroute a request,Demonstrate how to reroute a request,No
+142,R1,478,PATS-010,Whitespace/bullets normalized.,Demonstrate how to see Pinned actions. ,Demonstrate how to see Pinned actions.,No
+143,R8,482,PIV-002,Link normalized (trailing spaces and tracking parameters removed).,https://dvagov.sharepoint.com/:b:/r/sites/VHAAUGHAS/Shared%20Documents/SPONSOR%20QUICK%20REFERENCE%20GUIDE.pdf?csf=1&web=1&e=JKkr0b,https://dvagov.sharepoint.com/:b:/r/sites/VHAAUGHAS/Shared%20Documents/SPONSOR%20QUICK%20REFERENCE%20GUIDE.pdf,No
+144,R8,484,POL-001,Public URL moved from the text into the supporting link.,"Locate VHA Publications for (Brochures, Directives, Handbooks, Policies, VA Forms, Memos, etc.) - https://www.va.gov/vhapublications/publications.cfm?Pub=1","Locate VHA Publications (Brochures, Directives, Handbooks, Policies, VA Forms, Memos, etc.)",No
+145,R8,484,POL-001,Public link taken from the skill text.,,https://www.va.gov/vhapublications/publications.cfm?Pub=1,No
+146,R6,502,POL-019,'Knowledge of' added for consistency with the neighboring items.,VHA Directive 1162.06 - Veteran Justice Programs,Knowledge of VHA Directive 1162.06 - Veteran Justice Programs,No
+147,R6,503,POL-020,'Knowledge of' added for consistency with the neighboring items.,VHA Directive 1601D.02 - Treatment of Allied Beneficiaries,Knowledge of VHA Directive 1601D.02 - Treatment of Allied Beneficiaries,No
+148,R15,528,SMSG-002,Completed so the statement is clear outside its topic (e.g. in a training-needs list).,Demonstrate how to retrieve,Demonstrate how to retrieve a secure message,No
+149,R15,529,SMSG-003,Completed so the statement is clear outside its topic.,Demonstrate how to respond,Demonstrate how to respond to a secure message,No
+150,R15,530,SMSG-004,Completed so the statement is clear outside its topic.,Demonstrate how to forward,Demonstrate how to forward a secure message,No
+151,R15,531,SMSG-005,Completed so the statement is clear outside its topic.,Demonstrate how to complete,Demonstrate how to complete a secure message,No
+152,R2,533,SMES-001,"'Verbalize; ,' artifact removed.","Identify, Verbalize; , and demonstrate where to document Your Daily DMS information","Identify, verbalize, and demonstrate where to document your daily DMS information",No
+153,R2,547,SMES-015,'Verbalize; :' artifact removed.,Verbalize; : What is considered a Safety issue/concern,Verbalize what is considered a Safety issue/concern,No
+154,R2,548,SMES-016,'Verbalize; :' artifact removed.,Verbalize; : What is considered a Method issue/concern,Verbalize what is considered a Method issue/concern,No
+155,R2,549,SMES-017,'Verbalize; :' artifact removed.,Verbalize; : What is considered an Equipment issue/concern,Verbalize what is considered an Equipment issue/concern,No
+156,R2,550,SMES-018,'Verbalize; :' artifact removed.,Verbalize; : What is considered a Supply issue/concern,Verbalize what is considered a Supply issue/concern,No
+157,R2,551,SMES-019,'Verbalize; :' artifact removed.,Verbalize; : What is considered a Staffing issue/concern,Verbalize what is considered a Staffing issue/concern,No
+158,R6,555,SMES-023,Duplicated words 'how to How to' removed; object added for clarity.,Demonstrate how to How to Submit,Demonstrate how to submit the DMS Board form,No
+159,R1,556,SMES-024,Whitespace/bullets normalized.,Find the HAS SMESS List in the HAS SharePoint: HAS SMESS SharePoint List ,Find the HAS SMESS List in the HAS SharePoint: HAS SMESS SharePoint List,No
+160,R15,562,VATS-004,Completed so the statement is clear outside its topic.,Demonstrate how to approve,Demonstrate how to approve a leave request,No
+161,R15,563,VATS-005,Completed so the statement is clear outside its topic.,Demonstrate how to deny,Demonstrate how to deny a leave request,No
+162,R15,564,VATS-006,'Demonstrate revert leave request' completed.,Demonstrate revert leave request,Demonstrate how to revert a leave request,No
+163,R1,566,VATS-008,Whitespace/bullets normalized.,Demonstrate how to certify a timecard ,Demonstrate how to certify a timecard,No
+164,R14,599,VSTA-SCH-022,'How to …' rewritten in the imperative style of the VistA menu items.,How to Make a Recall Reminder Within Patient Home Screen (RR),Make a Recall Reminder Within Patient Home Screen (RR),No
+165,R14,600,VSTA-SCH-023,'How to …' rewritten in the imperative style of the VistA menu items.,How to View/Edit a Recall Reminder Within Patient Home Screen (RR),View/Edit a Recall Reminder Within Patient Home Screen (RR),No
+166,R14,601,VSTA-SCH-024,'How to …' rewritten in the imperative style of the VistA menu items.,How to Display Team Information Within Patient Home Screen (TI),Display Team Information Within Patient Home Screen (TI),No
+167,R1,605,VSTA-RPT-002,Whitespace/bullets normalized.,Open Recall Report ,Open Recall Report,No
+168,R1,611,VSTA-RPT-008,Whitespace/bullets normalized.,Knowledge of Report of Contact ,Knowledge of Report of Contact,No
+169,R6,626,VSTA-RPT-023,Apostrophe removed (Unique’s -> Uniques; also on the official form).,TOFU Trend of Facility Unique’s by 12 Month Date Range,TOFU Trend of Facility Uniques by 12 Month Date Range,No
+170,R1,634,VSTA-RPT-031,Whitespace/bullets normalized.,Clinic With Greater Than 1 Cancellation ,Clinic With Greater Than 1 Cancellation,No
+171,R1,643,VSTA-RPT-040,Whitespace/bullets normalized.,Schedule Recall Appointment ,Schedule Recall Appointment,No
+172,R1,675,YRIT-003,Whitespace/bullets normalized.,Identify and Verbalize;  the multiple options for ePAS support,Identify and Verbalize; the multiple options for ePAS support,No
+173,R2,675,YRIT-003,'Verbalize;' find/replace artifact removed.,Identify and Verbalize; the multiple options for ePAS support,Identify and verbalize the multiple options for ePAS support,No
+174,R4,154,CPRS-CON-001,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+175,R4,155,CPRS-CON-002,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+176,R4,156,CPRS-CON-003,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+177,R4,157,CPRS-CON-004,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+178,R4,158,CPRS-CON-005,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+179,R4,159,CPRS-CON-006,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+180,R4,160,CPRS-CON-007,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+181,R4,161,CPRS-CON-008,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+182,R4,162,CPRS-CON-009,Topic: moved to 'CPRS: Consults'.,CPRS: Notes,CPRS: Consults,No
+183,R5,266,EPAS-NAV-001,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+184,R5,267,EPAS-NAV-002,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+185,R5,268,EPAS-NAV-003,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+186,R5,269,EPAS-NAV-004,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+187,R5,270,EPAS-NAV-005,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+188,R5,271,EPAS-NAV-006,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+189,R5,272,EPAS-NAV-007,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+190,R5,273,EPAS-NAV-008,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+191,R5,274,EPAS-NAV-009,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+192,R5,275,EPAS-NAV-010,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+193,R5,276,EPAS-NAV-011,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+194,R5,277,EPAS-NAV-012,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+195,R5,278,EPAS-NAV-013,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+196,R5,279,EPAS-NAV-014,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+197,R5,280,EPAS-NAV-015,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+198,R5,281,EPAS-NAV-016,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+199,R5,282,EPAS-NAV-017,Topic: moved to 'ePAS: Overview and Navigation'.,Electronic Permissions Access System,ePAS: Overview and Navigation,No
+200,R5,284,EPAS-REQ-001,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+201,R5,285,EPAS-REQ-002,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+202,R5,286,EPAS-REQ-003,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+203,R5,287,EPAS-REQ-004,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+204,R5,288,EPAS-REQ-005,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+205,R5,290,EPAS-REQ-006,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+206,R5,291,EPAS-REQ-007,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+207,R5,292,EPAS-REQ-008,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+208,R5,293,EPAS-REQ-009,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+209,R5,294,EPAS-REQ-010,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+210,R5,297,EPAS-REQ-011,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+211,R5,298,EPAS-REQ-012,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+212,R5,299,EPAS-REQ-013,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+213,R5,300,EPAS-REQ-014,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+214,R5,301,EPAS-REQ-015,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+215,R5,302,EPAS-REQ-016,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+216,R5,303,EPAS-REQ-017,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+217,R5,304,EPAS-REQ-018,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+218,R5,305,EPAS-REQ-019,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+219,R5,306,EPAS-REQ-020,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+220,R5,307,EPAS-REQ-021,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+221,R5,308,EPAS-REQ-022,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+222,R5,309,EPAS-REQ-023,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+223,R5,310,EPAS-REQ-024,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+224,R5,311,EPAS-REQ-025,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+225,R5,312,EPAS-REQ-026,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+226,R5,313,EPAS-REQ-027,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+227,R5,315,EPAS-REQ-028,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+228,R5,316,EPAS-REQ-029,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+229,R5,317,EPAS-REQ-030,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+230,R5,318,EPAS-REQ-031,Topic: moved to 'ePAS: Access Request Template – Setup and Request Screen'.,Electronic Permissions Access System,ePAS: Access Request Template – Setup and Request Screen,No
+231,R5,320,EPAS-ACC-001,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+232,R5,321,EPAS-ACC-002,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+233,R5,322,EPAS-ACC-003,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+234,R5,324,EPAS-ACC-004,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+235,R5,325,EPAS-ACC-005,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+236,R5,326,EPAS-ACC-006,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+237,R5,327,EPAS-ACC-007,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+238,R5,328,EPAS-ACC-008,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+239,R5,329,EPAS-ACC-009,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+240,R5,330,EPAS-ACC-010,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+241,R5,331,EPAS-ACC-011,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+242,R5,332,EPAS-ACC-012,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+243,R5,333,EPAS-ACC-013,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+244,R5,334,EPAS-ACC-014,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+245,R5,335,EPAS-ACC-015,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+246,R5,336,EPAS-ACC-016,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+247,R5,337,EPAS-ACC-017,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+248,R5,338,EPAS-ACC-018,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+249,R5,339,EPAS-ACC-019,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+250,R5,340,EPAS-ACC-020,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+251,R5,341,EPAS-ACC-021,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+252,R5,342,EPAS-ACC-022,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+253,R5,343,EPAS-ACC-023,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+254,R5,344,EPAS-ACC-024,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+255,R5,345,EPAS-ACC-025,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+256,R5,346,EPAS-ACC-026,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+257,R5,347,EPAS-ACC-027,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+258,R5,348,EPAS-ACC-028,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+259,R5,349,EPAS-ACC-029,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+260,R5,350,EPAS-ACC-030,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+261,R5,352,EPAS-ACC-031,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+262,R5,354,EPAS-ACC-032,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+263,R5,355,EPAS-ACC-033,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+264,R5,356,EPAS-ACC-034,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+265,R5,357,EPAS-ACC-035,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+266,R5,358,EPAS-ACC-036,"Topic: moved to 'ePAS: Access Request Template – Type of Access, Comments and Instructions'.",Electronic Permissions Access System,"ePAS: Access Request Template – Type of Access, Comments and Instructions",No
+267,R3,,,Verification text converted to codes (482 rows).,Observation; Demonstration; Verbalize; ,OB/D/V,No
+268,R3,,,Verification text converted to codes (106 rows).,Verbalize; ,V,No
+269,R3,,,Verification text converted to codes (21 rows).,Demonstration; ,D,No
+270,R3,,,Verification text converted to codes (18 rows).,Demonstration; Verbalize; ,D/V,No
+271,R3,,,Verification text converted to codes (1 rows).,Observation; Verbalize; ,OB/V,No
+272,R7,,,Target role normalized (435 rows).,All,All,No
+273,R7,,,Target role normalized (187 rows).,Supervisors;,Supervisor,No
+274,R7,,,Target role normalized (12 rows).,Enrollment; AODs; Supervisors;,Enrollment; AOD; Supervisor,No
+275,R7,,,Target role normalized (1 rows).,Enrollment; Supervisors;,Enrollment; Supervisor,No
+276,R7,,,The Audits topic header row listed 'Schedulers; AODs; Supervisors' while its 6 skills were 'Supervisors;' only. The owner confirmed Audits is Supervisor-only (D-017).,Schedulers; AODs; Supervisors,Supervisor,No
+277,R4,,,"New topic 'CPRS: Consults' (CPRS-CON) created from the second, unlabeled run of 'CPRS: Notes' (rows 153-162).",CPRS: Notes,CPRS: Consults,No
+278,R5,,,"ePAS split into three topics: Overview and Navigation (EPAS-NAV), Access Request Template – Setup and Request Screen (EPAS-REQ), and – Type of Access, Comments and Instructions (EPAS-ACC). Sub-topics follow the official form's headings; the spurious third header row (row 314) split 'General Information' in two and was removed.",Electronic Permissions Access System,3 topics,No
+279,R11,,,Sub-topic CPRS-CVR.01 'Patient Selection' added to CPRS-CVR (original rows 40-44).,,Patient Selection,No
+280,R11,,,Sub-topic CPRS-CVR.02 'Patient Inquiry Screen' added to CPRS-CVR (original rows 45-66).,,Patient Inquiry Screen,No
+281,R11,,,Sub-topic CPRS-CVR.03 'Cover Sheet Sections' added to CPRS-CVR (original rows 67-82).,,Cover Sheet Sections,No
+282,R11,,,Sub-topic CPRS-CVR.04 'Menus and Tools' added to CPRS-CVR (original rows 83-98).,,Menus and Tools,No
+283,R11,,,Sub-topic VSTA-RPT.01 'Scheduling and Patient Reports' added to VSTA-RPT (original rows 604-616).,,Scheduling and Patient Reports,No
+284,R11,,,Sub-topic VSTA-RPT.02 'Encounter and Workload Reports' added to VSTA-RPT (original rows 617-627).,,Encounter and Workload Reports,No
+285,R11,,,Sub-topic VSTA-RPT.03 'Clinic Reports' added to VSTA-RPT (original rows 628-637).,,Clinic Reports,No
+286,R11,,,Sub-topic VSTA-RPT.04 'Scheduling Menus' added to VSTA-RPT (original rows 638-643).,,Scheduling Menus,No
+287,R11,,,Sub-topic VSTA-RPT.05 'MailMan and Alerts' added to VSTA-RPT (original rows 644-651).,,MailMan and Alerts,No
+288,R11,,,Sub-topic VSTA-RPT.06 'Enrollment and Eligibility' added to VSTA-RPT (original rows 652-657).,,Enrollment and Eligibility,No
+289,R11,,,Sub-topic VSTA-RPT.07 'Employee Menu and User Toolbox' added to VSTA-RPT (original rows 658-663).,,Employee Menu and User Toolbox,No
+290,R11,,,"Sub-topic HRS.01 'Staffing, Position Actions and Recruitment' added to HRS (original rows 395-407, 418).",,"Staffing, Position Actions and Recruitment",No
+291,R11,,,Sub-topic HRS.02 'Phases of the Hiring Process' added to HRS (original rows 408-417).,,Phases of the Hiring Process,No
+292,R11,,,Sub-topic KDEF.01 'Scheduling Dates' added to KDEF (original rows 437-440).,,Scheduling Dates,No
+293,R11,,,Sub-topic KDEF.02 'Community Care Opt-In and Opt-Out' added to KDEF (original rows 441-442).,,Community Care Opt-In and Opt-Out,No
+294,R11,,,Sub-topic KDEF.03 'Eligibility Documents and Identification Cards' added to KDEF (original rows 443-447).,,Eligibility Documents and Identification Cards,No
+295,R11,,,Sub-topic KDEF.04 'Consult Statuses' added to KDEF (original rows 448-454).,,Consult Statuses,No
+296,R11,,,Sub-topic KDEF.05 'Priority Groups' added to KDEF (original rows 455-462).,,Priority Groups,No
+297,R11,,,Sub-topic KDEF.06 'ICARE Values' added to KDEF (original rows 463).,,ICARE Values,No
+298,R11,,,Sub-topic SMES.01 'Daily DMS Documentation' added to SMES (original rows 533).,,Daily DMS Documentation,No
+299,R11,,,Sub-topic SMES.02 'DMS Board Form Fields' added to SMES (original rows 534-546).,,DMS Board Form Fields,No
+300,R11,,,Sub-topic SMES.03 'Issue Categories' added to SMES (original rows 547-551).,,Issue Categories,No
+301,R11,,,"Sub-topic SMES.04 'Details, Notes and Submission' added to SMES (original rows 552-557).",,"Details, Notes and Submission",No
+302,R11,,,Sub-topic EPAS-NAV.01 'Navigation and Documents' added to EPAS-NAV (original rows 266-277).,,Navigation and Documents,No
+303,R11,,,Sub-topic EPAS-NAV.02 'Help and Rules of Behavior' added to EPAS-NAV (original rows 278-282).,,Help and Rules of Behavior,No
+304,R11,,,Sub-topic EPAS-REQ.01 'Getting Started' added to EPAS-REQ (original rows 284-288).,,Getting Started,No
+305,R11,,,Sub-topic EPAS-REQ.02 'Select Templates' added to EPAS-REQ (original rows 290-294).,,Select Templates,No
+306,R11,,,Sub-topic EPAS-REQ.03 'Request Screen – Request Section' added to EPAS-REQ (original rows 297-299).,,Request Screen – Request Section,No
+307,R11,,,"Sub-topic EPAS-REQ.04 'Request Screen – General Information' added to EPAS-REQ (original rows 300-313, 315-318).",,Request Screen – General Information,No
+308,R11,,,Sub-topic EPAS-ACC.01 'Type of Access Screen – Network' added to EPAS-ACC (original rows 320-322).,,Type of Access Screen – Network,No
+309,R11,,,Sub-topic EPAS-ACC.02 'Type of Access Screen – VistA/CPRS/CAPRI' added to EPAS-ACC (original rows 324-334).,,Type of Access Screen – VistA/CPRS/CAPRI,No
+310,R11,,,Sub-topic EPAS-ACC.03 'Type of Access Screen – CPRS' added to EPAS-ACC (original rows 335-343).,,Type of Access Screen – CPRS,No
+311,R11,,,Sub-topic EPAS-ACC.04 'Type of Access Screen – Other Authorizations' added to EPAS-ACC (original rows 344-346).,,Type of Access Screen – Other Authorizations,No
+312,R11,,,Sub-topic EPAS-ACC.05 'Affirmations' added to EPAS-ACC (original rows 347).,,Affirmations,No
+313,R11,,,Sub-topic EPAS-ACC.06 'Security and Privacy' added to EPAS-ACC (original rows 348-350).,,Security and Privacy,No
+314,R11,,,Sub-topic EPAS-ACC.07 'Comments Section' added to EPAS-ACC (original rows 352).,,Comments Section,No
+315,R11,,,Sub-topic EPAS-ACC.08 'Instructions Section' added to EPAS-ACC (original rows 354-357).,,Instructions Section,No
+316,R11,,,Sub-topic EPAS-ACC.09 'Save or Delete Template' added to EPAS-ACC (original rows 358).,,Save or Delete Template,No
+317,R9,,,Stable keys assigned: SkillKey = <TopicCode>-<NNN> and ResponseIndex 1..622 in display order. Keys are immutable once published (D-012).,Competency Code legend text,SkillKey + ResponseIndex,No
+318,R10,,,"Display order follows the official checklist form (systems grouped). Change 'System Order', 'Topic Order' and 'Step #' to reorder.",alphabetical by system,official form order,No
+319,R1,,,39 topic header rows ('Step # = n/a') removed; topics are defined on the Structure sheet.,,,No
+320,R1,,,Topic name trailing space removed.,VistA Task: Scheduling & Appointment Management␠,VistA Task: Scheduling & Appointment Management,No

@@ -5,7 +5,7 @@ description: "SharePoint list and catalog data rules: typed column names, provis
 
 # SharePoint lists and catalog data
 
-**Specs:** [Plan of Action §4.5 (naming), §6 (Catalog) and §7 (Submissions)](../../docs/v0.1.2_PlanOfAction.md#45-sharepoint-column-naming-convention-d-019).
+**Specs:** [Plan of Action §4.5 (naming), §6 (Catalog) and §7 (Submissions)](../../docs/v0.2.0_PlanOfAction.md#45-sharepoint-column-naming-convention-d-019).
 
 ## Column naming (decision D-019)
 

@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/KCoderVA/auto-competencies/security/advisories/new
     about: Report vulnerabilities or accidental data exposure privately. Never post sensitive data in a public issue.
   - name: Project plan and open questions
-    url: https://github.com/KCoderVA/auto-competencies/blob/main/docs/v0.1.2_PlanOfAction.md
+    url: https://github.com/KCoderVA/auto-competencies/blob/main/docs/v0.2.0_PlanOfAction.md
     about: Read the plan of action before proposing larger changes.

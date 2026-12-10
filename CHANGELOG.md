@@ -9,6 +9,71 @@ All notable public-facing changes to **509 HAS Auto-Competencies** are documente
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-10
+
+_Logged 2026-12-10 15:51 -05:00 (America/New_York) - Competency catalog cleanup, canonical catalog and SharePoint catalog workbook (Phase 2; change set started 14:17 -05:00)_
+
+### Added
+
+- **Catalog master (local-only).** The owner's listing `docs/source/userInputs/2026.12.10_FullCompetencyListing.xlsx` and its CSV twin were archived unmodified first, with the SHA-256 recorded.
+  - The new one-time `scripts/python/migrate_source_listing.py` then rebuilt the listing as an owner-editable master. Sheets: `README`, `Skills` (an Excel table with data validation), `Structure`, `ChangesFromSource` and `Legend`.
+  - Cleanup rules R1–R15 (decision D-021):
+    - **622 skills** in 25 systems, **39 topics** and 38 sub-topics. The 635 tagged rows lost 7 heading rows and 6 exact duplicates.
+    - New topic **CPRS: Consults**, split out of *CPRS: Notes*.
+    - ePAS split into three topics, with sub-topics from the official form.
+    - Sub-topics for the long topics (CPRS Cover Sheet, VistA reports, Tiered Huddle/SMESS board, HR Smart, Key Terms).
+    - `Verbalize;` artifacts removed. 17 typo and wording fixes, 18 "How to …" items rewritten with action verbs, 8 incomplete statements completed.
+    - Verification text converted to codes. Role scopes normalized; *Audits* is Supervisor-only (D-017).
+    - Display order follows the official checklist form.
+  - **320 logged changes, 8 of them flagged for owner review.**
+- **Canonical catalog** (catalog version `2026.12.10`, with a content hash), built by the new `scripts/python/build_catalog.py`:
+  - `src/data/catalog/v0.2.0_CompetencyCatalog.json` and `.csv`
+  - `src/data/catalog/v0.2.0_CatalogChangesFromSource.csv`: the sanitized change log
+  - `src/data/catalog/v0.2.0_CatalogBuildReport.md`: skills per role (Scheduler 431, Enrollment 443, AOD 442, Supervisor 622) and the owner review items
+
+  The builder keeps `SkillKey` (`<TopicCode>-<NNN>`, e.g. `CPRS-CON-003`) and `ResponseIndex` (1–622) immutable and append-only, checked against the latest published catalog (D-012).
+- **Catalog reference page** `docs/catalog/2026.12.10_CompetencyCatalog.html`:
+  - immutable and self-contained, with every skill by system, topic and step
+  - anchors for each topic and skill
+  - a role filter with `#role=SCH`-style deep links, light/dark themes and print styles
+  - it is the target of the submissions' `CatalogReferenceUrl` (D-022) and is published on GitHub Pages
+- **D2 deliverable: SharePoint Competency Catalog.** Built from the committed catalog by the new `scripts/python/build_sp_catalog_workbook.py`, which also runs in CI.
+  - `dist/v0.2.0_SP_HASCompetencyCatalog_Import.xlsx`, with these sheets:
+    - `README`
+    - `CompetencyCatalog`: the import table `tblCompetencyCatalog`, one row per skill
+    - `CatalogOutline`: collapsible System ▸ Topic ▸ Sub-topic outline
+    - `ColumnDictionary`, with each column's `SchemaXml`
+    - `Values`
+    - `ChangesFromSource`
+  - `dist/v0.2.0_SP_HASCompetencyCatalog_Provision.js`: a browser-console script that provisions the list `HASCompetencyCatalog`.
+    - 34 typed columns with exact internal names (D-019), plus indexes, three views and all items
+    - idempotent, with `dryRun` and `skipItems` options; no app registration, admin rights or premium connector needed
+  - `src/sharePoint/v0.2.0_HASCompetencyCatalog_Schema.json`: the list schema.
+- Shared code: the catalog module `scripts/python/catalog_model.py` and the template `scripts/python/templates/provision-sharepoint-list.js`.
+- Tests and tooling:
+  - `tests/python/test_catalog.py` (pytest): keys, counts, roles, sanitization, privacy, determinism, and committed outputs matching the master.
+  - `tests/js/provision.test.mjs` (Node test runner).
+  - `scripts/python/requirements-dev.txt` and VS Code tasks for the catalog builds and tests.
+- Decisions in `docs/project/v0.2.0_DecisionLog.md`: D-023 (catalog structure: skill rows only, local master, catalog version = master date, immutable reference pages, provisioning script) and D-024 (test tooling).
+
+### Changed
+
+- Re-versioned the plan and decision log to `docs/v0.2.0_PlanOfAction.md` and `docs/project/v0.2.0_DecisionLog.md`. All references were updated.
+  - Plan section 6 now documents the implemented catalog design (columns, cleanup rules, provisioning, acceptance).
+  - Phases 1 and 2 are marked done.
+  - The URL contract examples use the 622-skill catalog, and section 19 lists the next steps.
+- `.github/workflows/validate.yml` now also runs the Python tests (Python 3.13) and the JavaScript tests (Node 22).
+- `scripts/python/requirements.txt`: python-docx `>=1.2.0,<2`. This includes the Dependabot update proposed in pull request #1.
+- These files now describe the catalog files, builders and test commands:
+  - `README.md`, `docs/index.html`, `docs/README.md` and `AGENTS.md`
+  - `.github/instructions/scripts.instructions.md`
+  - the folder READMEs in `src/data/`, `src/sharePoint/`, `dist/`, `docs/source/`, `scripts/` and `tests/`
+- `.github/ISSUE_TEMPLATE/competency_catalog_change.yml`: the example key now uses the new format (`CPRS-CON-003`).
+
+### Security
+
+- Supporting-document links are sanitized with a parameter allow-list (`id`, `pub`, `viewid`, `folderid`), so personal identifiers and tracking parameters from the source links are not published. A test fails if an e-mail address or a personal link parameter appears in any published catalog output.
+
 ## [0.1.2] - 2026-12-10
 
 _Logged 2026-12-10 14:00 -05:00 (America/New_York) - Owner answers incorporated (Q-01, Q-04, Q-06, Q-17, Q-20); first publication (change set started 13:45 -05:00)_
@@ -89,5 +154,6 @@ _Logged 2026-12-10 10:42 -05:00 (America/New_York) - Baseline captured by the pr
 
 - Baseline state before any agent work. The owner downloaded canvas app *509 HAS Competency Checklist App* v0.1.0 (Power Apps GCC), unpacked it with the Power Platform CLI, and placed the source inputs (official checklist form, competency listing spreadsheet) and two design-reference templates in the workspace. All of these are local-only and not published.
 
-[Unreleased]: https://github.com/KCoderVA/auto-competencies/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/KCoderVA/auto-competencies/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/KCoderVA/auto-competencies/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/KCoderVA/auto-competencies/releases/tag/v0.1.2

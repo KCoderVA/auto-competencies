@@ -5,7 +5,7 @@ description: "Power Automate flow rules: standard connectors, naming, error hand
 
 # Power Automate flows
 
-**Spec:** [Plan of Action §10](../../docs/v0.1.2_PlanOfAction.md#10-power-automate-flows-plan).
+**Spec:** [Plan of Action §10](../../docs/v0.2.0_PlanOfAction.md#10-power-automate-flows-plan).
 
 - **Standard connectors only:** SharePoint, Office 365 Outlook, Office 365 Users, Microsoft Teams, the Power Apps (V2) trigger and optionally Approvals. No HTTP triggers, premium connectors or Dataverse tables.
 - **Naming:** `CompSub-NN-Purpose` (for example `CompSub-01-OnSubmit`). Power Apps references the flow without hyphens (`CompSub01OnSubmit`).

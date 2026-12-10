@@ -1,5 +1,5 @@
-# Repository hygiene and static checks for every push to main and every pull request.
-# Last updated in project version 0.1.1 (2026-12-10)
+# Repository hygiene, static checks and tests for every push to main and every pull request.
+# Last updated in project version 0.2.0 (2026-12-10)
 name: Validate
 
 on:
@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   hygiene:
-    name: Repository hygiene
+    name: Repository hygiene and tests
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -37,5 +37,21 @@ jobs:
           $results | Format-Table -AutoSize | Out-String -Width 200 | Write-Host
           if ($results.Count -gt 0) { exit 1 }
 
-      - name: Python syntax check
-        run: python3 -m compileall -q scripts/python
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Python syntax check and tests (catalog model, committed catalog, SharePoint builder)
+        run: |
+          python -m compileall -q scripts/python
+          python -m pip install --no-cache-dir -r scripts/python/requirements-dev.txt
+          python -m pytest -q tests/python
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: JavaScript tests (SharePoint provisioning script against a mock REST API)
+        run: node --test tests/js/provision.test.mjs

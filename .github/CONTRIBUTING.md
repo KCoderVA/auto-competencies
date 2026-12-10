@@ -5,7 +5,7 @@ Thank you for helping improve this project. These rules apply to people **and** 
 ## Before you start
 
 1. Read [AGENTS.md](../AGENTS.md) and the [Project Conventions](../docs/project/v0.1.2_ProjectConventions.md).
-2. Check the [Plan of Action](../docs/v0.1.2_PlanOfAction.md) and open issues so that work is not duplicated.
+2. Check the [Plan of Action](../docs/v0.2.0_PlanOfAction.md) and open issues so that work is not duplicated.
 3. For catalog content changes (new, changed or retired skills), open a **Competency catalog change** issue first. The HAS training owner must approve content changes.
 
 ## Workflow

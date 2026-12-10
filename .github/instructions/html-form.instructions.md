@@ -5,7 +5,7 @@ description: "Standalone HTML self-attestation form: single file, offline, Secti
 
 # Standalone HTML self-attestation form
 
-**Spec:** [Plan of Action §5 and §8](../../docs/v0.1.2_PlanOfAction.md#5-deliverable-d1--standalone-html-self-attestation-form).
+**Spec:** [Plan of Action §5 and §8](../../docs/v0.2.0_PlanOfAction.md#5-deliverable-d1--standalone-html-self-attestation-form).
 
 ## Hard requirements
 

@@ -1,6 +1,6 @@
 # Python dependencies for scripts/python/*.py
 # Install (inside the workspace virtual environment, never globally):
 #   py -3 -m venv .venv
-#   .venv\Scripts\python -m pip install --no-cache-dir -r scripts/python/requirements.txt
+#   .venv\Scripts\python -m pip install --no-cache-dir -r scripts/python/requirements-dev.txt
 openpyxl>=3.1.5,<4
-python-docx>=1.1,<2
+python-docx>=1.2.0,<2

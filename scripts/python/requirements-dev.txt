@@ -1,0 +1,4 @@
+# Development and test dependencies (runtime dependencies plus the test runner).
+# Install into the workspace .venv:  .venv\Scripts\python -m pip install --no-cache-dir -r scripts/python/requirements-dev.txt
+-r requirements.txt
+pytest>=8,<10

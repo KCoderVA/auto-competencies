@@ -25,7 +25,7 @@ body:
     id: skill-key
     attributes:
       label: Affected SkillKey(s)
-      description: For example CPRS-CONS-003. Leave blank for new skills.
+      description: For example CPRS-CON-003. Leave blank for new skills.
   - type: input
     id: location
     attributes:

@@ -60,6 +60,39 @@
       "osx": { "command": "python3", "args": ["${workspaceFolder}/scripts/python/analyze_source_inputs.py", "--out", "docs/data/local/source-profile.generated.md"] },
       "options": { "env": { "PYTHONDONTWRITEBYTECODE": "1" } },
       "problemMatcher": []
+    },
+    {
+      "label": "Catalog: Build canonical catalog (needs local master)",
+      "type": "process",
+      "command": "py",
+      "args": ["-3", "${workspaceFolder}/scripts/python/build_catalog.py"],
+      "options": { "env": { "PYTHONDONTWRITEBYTECODE": "1" } },
+      "problemMatcher": []
+    },
+    {
+      "label": "Catalog: Build SharePoint workbook, schema and provisioning script",
+      "type": "process",
+      "command": "py",
+      "args": ["-3", "${workspaceFolder}/scripts/python/build_sp_catalog_workbook.py"],
+      "options": { "env": { "PYTHONDONTWRITEBYTECODE": "1" } },
+      "problemMatcher": []
+    },
+    {
+      "label": "Tests: Python (pytest in .venv)",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": ["-m", "pytest", "-q", "tests/python"],
+      "options": { "env": { "PYTHONDONTWRITEBYTECODE": "1" } },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Tests: JavaScript (provisioning script)",
+      "type": "process",
+      "command": "node",
+      "args": ["--test", "tests/js/provision.test.mjs"],
+      "group": "test",
+      "problemMatcher": []
     }
   ],
   "inputs": [
