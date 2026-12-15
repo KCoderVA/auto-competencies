@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "appName": "HAS Competency Sidecar",
+  "htmlFile": "HAS_Competency_Form.html",
+  "writeMode": "Direct",
+  "browser": "msedge",
+  "downloadFolder": "",
+  "deleteLocalReceiptAfterSave": true,
+  "requireIdentityMatch": true,
+  "adLookup": true,
+  "lockTimeoutSeconds": 60,
+  "sessionRetentionDays": 3,
+  "watch": {
+    "maxMinutes": 120,
+    "idleMinutesAfterReceipt": 15,
+    "pollMs": 1500
+  },
+  "annual": {
+    "intervalDays": 365,
+    "dueWindowDays": 60,
+    "maxCycles": 10
+  }
+}

@@ -1,0 +1,62 @@
+HAS COMPETENCY SIDECAR  -  TEST PLAN (two machines, then a few employees)
+========================================================================
+
+BEFORE YOU START (developer machine)
+  1. Run Setup-Sidecar.ps1 (add -SeedTestData for fake history).  It ends with a self-test: every line should say PASS.
+     Typical FAIL causes:  Edge not on PATH (harmless), Data folder not writable (permissions), PowerShell language mode.
+  2. Quick check of PowerShell restrictions on a typical employee PC:
+         $ExecutionContext.SessionState.LanguageMode        (FullLanguage or ConstrainedLanguage - both are OK for the launcher)
+         Get-ExecutionPolicy -List                            (a GPO-enforced AllSigned would block the script until it is signed)
+
+TEST 1 - brand-new user (INITIAL)
+  Machine A, normal user:  double-click "HAS Competency Form.lnk".
+  Expect: Edge opens; blue banner "No earlier submissions were found... recorded as a new Initial assessment";
+          name + e-mail filled and locked; the launcher window (minimized) says "Watching for your submission".
+  Fill the form (role, trainer, dates, answer everything, tick attestation) and click REVIEW SUBMISSION.
+  Expect: PowerApp opens in a new tab as before; in the dialog the line "Sending your record..." turns into
+          "Recorded in the central database at hh:mm" within a few seconds; a file HAS-CC-RECEIPT_*.json appears and
+          disappears in Downloads.
+  Check:  Data\Submissions.csv has 1 new row (AssessmentType = Initial); SubmissionExceptions.csv has the NAT/N-R skills;
+          EmployeeStatus.csv has a row with InitialDate, NextDueDate and Recert01Due..Recert10Due;  Inbox\ has
+          <sam>_<receiptId>.json;  Logs\Launcher_yyyyMM.log shows "receipt ... -> saved".
+
+TEST 2 - same user again (ANNUAL)
+  Launch again on Machine A (or B - same Windows account).
+  Expect: banner "Found 1 earlier submission ... recorded as an Annual re-assessment #1 re-certifying your Initial
+          assessment of <date>"; because it is only minutes later it says the next one is due in a year ("early").
+          Role, title, trainer, supervisor are pre-filled from last time; skills you marked NAT show "Last time: NAT".
+  Submit.  Check: a second Submissions.csv row (Annual, AnnualCycle 1, RelatedInitialFormId = the first FormId);
+          EmployeeStatus.csv: AnnualCount 1 and Recert01EmpDate filled.
+
+TEST 3 - simulated users with history (needs -SeedTestData)
+  .\Start-CompetencyForm.ps1 -TestUser "TESTRECENT|test.recent@example.test|Test Recent"   -> Annual, early
+  .\Start-CompetencyForm.ps1 -TestUser "TESTANNUAL|test.annual@example.test|Test Annual"   -> Annual, due soon, NAT badges
+  .\Start-CompetencyForm.ps1 -TestUser "TESTOVERDUE|test.overdue@example.test|Test Overdue" -> Annual, overdue
+  .\Start-CompetencyForm.ps1 -TestUser "BRANDNEW|brand.new@example.test|Brand New"          -> Initial
+  (Test users show a TEST USER tag in the banner.  Delete their rows from the CSVs afterwards, or run Setup -ResetData.)
+
+TEST 4 - two machines at the same time
+  Submit from Machine A and Machine B within the same minute (use -TestUser with different names if you only have one
+  login).  Expect both rows in Submissions.csv, no corruption, no leftover Data\.lock folder.  Log lines may mention
+  waiting for the lock; that is normal.
+
+TEST 5 - failure modes
+  a) Disconnect from the network (or make Data\ read-only), submit.  Expect the page to say "central folder was not
+     reachable"; the receipt is in %LOCALAPPDATA%\HAS_Competency\Outbox.  Reconnect and start the launcher again:
+     "Uploaded a record that was waiting on this computer".
+  b) Close the launcher window BEFORE clicking REVIEW SUBMISSION and submit.  The page says "Still waiting for the
+     launcher...".  Start the launcher again: it picks the receipt up from Downloads.
+  c) Rename a receipt to look like someone else's (edit user.sam).  Expect "receipt belongs to a different user" in the
+     launcher window and log, and nothing written.
+  d) Click REVIEW SUBMISSION twice.  Expect receipts -R1 and -R2 for the same FormId (both kept; history uses the latest).
+  e) writeMode "InboxOnly": submit; the page says "queued"; run Merge-Inbox.ps1; the rows appear.
+
+WHAT TO ASK THE FIRST FEW EMPLOYEES
+  * Did the shortcut open without a security warning?  (Screenshot any prompt.)
+  * Did Edge ask where to save the receipt or show a download warning?
+  * Did the page show the green "Recorded in the central database" message?  How long did it take?
+  * Anything confusing in the Initial / Annual banner?
+
+WHAT TO SEND ME (if something fails)
+  The last ~40 lines of Logs\Launcher_yyyyMM.log, the output of  .\Start-CompetencyForm.ps1 -SelfTest , and a
+  screenshot of the page banner.  Remove names first if you prefer.

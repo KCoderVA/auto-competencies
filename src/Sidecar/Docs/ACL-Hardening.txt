@@ -1,0 +1,49 @@
+HAS COMPETENCY SIDECAR  -  PERMISSIONS (ACL) HARDENING NOTES
+============================================================
+
+The prototype (writeMode "Direct") needs every employee to have MODIFY rights on the Data and Inbox folders. That is
+fine for a two-machine test and a small pilot. Before a wider rollout, tighten it. Have your file-server admin review
+these suggestions - they are starting points, not tested instructions for your environment.
+
+GOALS
+  * Employees can run the launcher (read program + config files).
+  * Employees can DROP a receipt file but cannot read, edit or delete other people's receipts.
+  * Only a service account (or you) can write the CSV database and read everything.
+  * Each employee can still find out whether THEY have submitted before.
+
+RECOMMENDED LAYOUT
+  Program files (Start-*, Sidecar.Common.ps1, Merge-Inbox.ps1, HTML, Config\)
+        Authenticated users / your group:  Read & Execute          Developers: Modify
+  Inbox\                                            (drop box)
+        Employees group:    "Create files / Write data" + "Create folders / Append data" on THIS folder only
+                            (no Read, no Delete, no Modify-existing)   e.g.  icacls Inbox /grant "DOMAIN\HAS-Employees:(WD,AD)"
+                            and make sure inherited Modify/Read rights are removed.
+        Service account:    Modify
+  Data\                                             (the database)
+        Service account (runs Merge-Inbox.ps1):  Modify
+        Developers:                              Modify
+        Employees:                               NO direct access            <-- see "history lookup" below
+  Logs\
+        Employees:  "Create files / Write data" + "Append data"   Developers: Modify
+
+  Then set  "writeMode": "InboxOnly"  in Config\sidecar.config.json and schedule Merge-Inbox.ps1 every 5-15 minutes
+  under the service account.
+
+HISTORY LOOKUP (the open design question)
+  With Data\ closed to employees the launcher can no longer read Submissions.csv to decide Initial vs Annual.
+  Options (pick one; I can build it):
+    A. Per-user history file.  Merge-Inbox.ps1 also writes  History\<sam>.json  (the user's own rows only) and grants
+       that one account Read on that one file (icacls on the file).  Launcher reads only its own file.
+    B. Keep Data\ readable (accept that all rows are visible to anyone who can run the launcher).
+    C. Move the database to SharePoint / SQL, where the PowerApp or a flow decides Initial vs Annual and passes
+       ?type=Annual to the form.
+    D. Ask the PowerApp "Start" button to launch the form (it already knows User().Email and can query SharePoint).
+
+OTHER HARDENING
+  * Sign the .ps1 files with a code-signing certificate if your policy requires AllSigned.
+  * Add the share to the Intranet zone / trusted sites so Windows does not show "open file - security warning".
+  * Consider Edge policy  DownloadDirectory  or a fixed download folder, so receipts land in a predictable place
+    (then set "downloadFolder" in the config).
+  * Back up Data\ and Inbox\ (Inbox receipts are the raw source of truth; the CSVs can always be rebuilt from them
+    with  Merge-Inbox.ps1  after clearing the CSVs).
+  * Retention: decide how long receipts and logs are kept and who can purge them.
